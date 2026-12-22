@@ -1,0 +1,363 @@
+{
+  "title": "The Glass Dome — Part 1",
+  "profile": "mystery_epic",
+  "theme": "dome_square",
+  "player": {
+    "id": "player",
+    "name": "Eli",
+    "skin": "#f2cba5",
+    "shirt": "#2e7d32",
+    "outfit": "jacket_zip",
+    "outfit_accent": "#f8fafc",
+    "sleeve": "#256829",
+    "pants": "#4a301f",
+    "hair": "#8c4a20",
+    "hair_style": "spiky",
+    "cap": null,
+    "detailed_face": true,
+    "face": "curious",
+    "scale": 1.0
+  },
+  "friends": [
+    {
+      "id": "mayor",
+      "name": "Mayor",
+      "skin": "#f0c8a0",
+      "shirt": "#172554",
+      "outfit": "suit_chain",
+      "outfit_accent": "#dc2626",
+      "pants": "#0f172a",
+      "hair": "#1f2937",
+      "mustache": true,
+      "detailed_face": true,
+      "face": "happy",
+      "scale": 1.04
+    },
+    {
+      "id": "kid",
+      "name": "Toby",
+      "skin": "#f5d3b3",
+      "shirt": "#15803d",
+      "outfit": "hoodie",
+      "pants": "#1d4ed8",
+      "hair": "#c2410c",
+      "hair_style": "spiky",
+      "detailed_face": true,
+      "face": "surprised_o",
+      "scale": 0.92
+    },
+    {
+      "id": "dad",
+      "name": "Dad",
+      "skin": "#e8be96",
+      "shirt": "#ea580c",
+      "outfit": "life_vest",
+      "outfit_secondary": "#1e3a8a",
+      "sleeve": "#1e3a8a",
+      "pants": "#334155",
+      "hair": "#3c2618",
+      "hair_style": "spiky",
+      "mustache": true,
+      "detailed_face": true,
+      "face": "angry_brows",
+      "scale": 1.05
+    }
+  ],
+  "segments": [
+    {
+      "theme": "dome_square",
+      "speaker": "narrator",
+      "text": "In this town, nobody is allowed to step past the giant glass dome.",
+      "camera": "dome_wide_up",
+      "action": "walk",
+      "player_x": 0.0,
+      "player_z": 1.5,
+      "face": "curious",
+      "actors": {
+        "mayor": { "x": -3.2, "z": 0.8, "action": "wave", "face": "happy", "yaw": 0.2 },
+        "kid": { "x": 3.1, "z": 1.2, "action": "jump", "face": "surprised_o", "yaw": -0.25 }
+      }
+    },
+    {
+      "theme": "dome_square",
+      "speaker": "narrator",
+      "text": "Everyone who tried has never returned.",
+      "camera": "dome_hero_crowd",
+      "action": "stand_phone",
+      "player_x": 0.0,
+      "player_z": 2.0,
+      "face": "determined",
+      "actors": {
+        "mayor": { "x": -3.4, "z": 1.2, "action": "point", "face": "happy", "yaw": 0.2 },
+        "kid": { "x": 3.2, "z": 1.4, "action": "walk", "face": "surprised_o", "yaw": -0.2 }
+      }
+    },
+    {
+      "theme": "dome_square",
+      "speaker": "narrator",
+      "text": "And tonight, I am climbing to the top.",
+      "camera": "hero_closeup",
+      "action": "hold_radio",
+      "player_x": 0.0,
+      "player_z": 2.0,
+      "face": "determined",
+      "sfx_list": [
+        { "kind": "bass_drop", "offset": 0.1, "volume": 0.65 }
+      ]
+    },
+    {
+      "theme": "dome_market",
+      "speaker": "narrator",
+      "text": "For one hundred years, our entire valley lived beneath the glass.",
+      "camera": "market_alley",
+      "action": "walk",
+      "player_x": 0.0,
+      "player_z": 2.0,
+      "face": "curious"
+    },
+    {
+      "theme": "dome_bell",
+      "speaker": "narrator",
+      "text": "Every evening, the bronze bell rings to remind us of three strict rules.",
+      "camera": "bell_closeup",
+      "action": "walk",
+      "player_x": 18.0,
+      "player_z": 0.0,
+      "face": "curious",
+      "sfx_list": [
+        { "kind": "bronze_bell", "offset": 0.1, "volume": 0.72 }
+      ]
+    },
+    {
+      "theme": "dome_square",
+      "speaker": "narrator",
+      "text": "Never touch the glass. Never launch anything upward.",
+      "camera": "dome_hero_crowd",
+      "action": "point",
+      "player_x": 0.0,
+      "player_z": 2.0,
+      "face": "determined",
+      "actors": {
+        "mayor": { "x": -3.2, "z": 1.0, "action": "angry_wave", "face": "angry_brows", "yaw": 0.15 },
+        "kid": { "x": 3.2, "z": 1.2, "action": "panic", "face": "scared", "yaw": -0.15 }
+      }
+    },
+    {
+      "theme": "dome_market_night",
+      "speaker": "narrator",
+      "text": "And if someone knocks from the outside, never knock back.",
+      "camera": "market_alley",
+      "action": "look_back",
+      "player_x": 0.0,
+      "player_z": 1.0,
+      "face": "shocked",
+      "flashlight": true,
+      "sfx_on_word": [
+        { "word": "knocks", "kind": "door_slam", "volume": 0.58 }
+      ]
+    },
+    {
+      "theme": "dome_memorial",
+      "speaker": "narrator",
+      "text": "In the center of town stands a memorial of everyone who tried to leave.",
+      "camera": "memorial_pan",
+      "action": "walk",
+      "player_x": 18.0,
+      "player_z": 0.0,
+      "face": "curious"
+    },
+    {
+      "theme": "dome_memorial",
+      "speaker": "narrator",
+      "text": "The portrait in the middle belongs to my father, who vanished eight years ago.",
+      "camera": "memorial_dad",
+      "action": "walk",
+      "player_x": 18.0,
+      "player_z": 0.0,
+      "face": "curious"
+    },
+    {
+      "theme": "dome_market_night",
+      "speaker": "narrator",
+      "text": "Then last night, his old radio crackled alive in my hands.",
+      "camera": "hero_closeup",
+      "action": "hold_radio",
+      "player_x": 0.0,
+      "player_z": 1.5,
+      "face": "shocked",
+      "sfx_list": [
+        { "kind": "radio_static", "offset": 0.65, "volume": 0.72 }
+      ]
+    },
+    {
+      "theme": "dome_market_night",
+      "speaker": "radio",
+      "text": "Eli... I am still alive. Climb the dome.",
+      "camera": "hero_closeup",
+      "action": "hold_radio",
+      "player_x": 0.0,
+      "player_z": 1.5,
+      "face": "scared",
+      "music_pull": true,
+      "music_pull_floor": 0.14,
+      "sfx_list": [
+        { "kind": "radio_static", "offset": 0.0, "volume": 0.55 }
+      ]
+    },
+    {
+      "theme": "dome_climb",
+      "speaker": "narrator",
+      "text": "I grabbed my gear and found a hidden steel ladder running straight up the frame.",
+      "camera": "climb_up",
+      "action": "climb_ladder",
+      "player_x": 0.0,
+      "player_y": 2.0,
+      "player_z": -1.8,
+      "face": "determined",
+      "sfx_list": [
+        { "kind": "wind_howl", "offset": 0.1, "volume": 0.55 }
+      ]
+    },
+    {
+      "theme": "dome_climb",
+      "speaker": "narrator",
+      "text": "After two hours, our entire village looked like tiny glowing toys below.",
+      "camera": "climb_up",
+      "action": "climb_ladder",
+      "player_x": 0.0,
+      "player_y": 14.0,
+      "player_z": -1.8,
+      "face": "scared",
+      "shake": 0.09,
+      "sfx_list": [
+        { "kind": "wind_howl", "offset": 0.0, "volume": 0.62 }
+      ]
+    },
+    {
+      "theme": "dome_overlook",
+      "speaker": "narrator",
+      "text": "As the sunrise broke, I finally reached the top. And everything froze.",
+      "camera": "sunset_vista",
+      "action": "hold_radio",
+      "player_x": 0.0,
+      "player_z": 1.2,
+      "face": "shocked",
+      "flash": true,
+      "flash_color": "#fde68a",
+      "sfx_list": [
+        { "kind": "ocean_swell", "offset": 0.1, "volume": 0.68 },
+        { "kind": "riser", "offset": 0.6, "volume": 0.45 }
+      ]
+    },
+    {
+      "theme": "dome_overlook",
+      "speaker": "narrator",
+      "text": "The entire world outside was completely underwater!",
+      "camera": "sunset_vista",
+      "action": "panic",
+      "player_x": 0.0,
+      "player_z": 1.2,
+      "face": "shocked",
+      "shake": 0.12,
+      "sfx_list": [
+        { "kind": "bass_drop", "offset": 0.0, "volume": 0.78 }
+      ]
+    },
+    {
+      "theme": "dome_overlook",
+      "speaker": "narrator",
+      "text": "Hundreds of abandoned skyscrapers rose from the sea, packed with people living on rooftops.",
+      "camera": "dome_hero_crowd",
+      "action": "hold_radio",
+      "player_x": 0.0,
+      "player_z": 2.0,
+      "face": "curious"
+    },
+    {
+      "theme": "dome_overlook",
+      "speaker": "narrator",
+      "text": "Everything we had been taught was a lie.",
+      "camera": "hero_closeup",
+      "action": "hold_radio",
+      "player_x": 0.0,
+      "player_z": 2.0,
+      "face": "shocked",
+      "music_cut": true,
+      "music_cut_floor": 0.05
+    },
+    {
+      "theme": "dome_overlook",
+      "speaker": "radio",
+      "text": "Eli, look to your left!",
+      "camera": "hero_closeup",
+      "action": "hold_radio",
+      "player_x": 0.0,
+      "player_z": 2.0,
+      "face": "scared",
+      "sfx_list": [
+        { "kind": "radio_static", "offset": 0.0, "volume": 0.65 }
+      ]
+    },
+    {
+      "theme": "dome_overlook",
+      "speaker": "narrator",
+      "text": "A rescue boat was racing toward the dome, and standing on it was my father.",
+      "camera": "center_closeup",
+      "action": "angry_wave",
+      "player_x": 28.0,
+      "player_z": 0.0,
+      "face": "angry_brows",
+      "actors": {
+        "dad": { "x": 0.0, "z": 1.6, "action": "angry_wave", "face": "angry_brows", "yaw": 0.0 }
+      }
+    },
+    {
+      "theme": "dome_overlook",
+      "speaker": "urgent",
+      "text": "That dome wasn't built to trap us! It holds the ocean back!",
+      "camera": "center_closeup",
+      "action": "angry_wave",
+      "player_x": 28.0,
+      "player_z": 0.0,
+      "face": "angry_brows",
+      "shake": 0.16,
+      "actors": {
+        "dad": { "x": 0.0, "z": 1.6, "action": "hold_radio", "face": "angry_brows", "yaw": 0.0 }
+      }
+    },
+    {
+      "theme": "dome_crack",
+      "speaker": "narrator",
+      "text": "Suddenly, a deafening crack ripped right beneath my boots.",
+      "camera": "crack_dramatic",
+      "action": "brace_crack",
+      "player_x": 0.0,
+      "player_z": -0.5,
+      "face": "scared",
+      "flash": true,
+      "flash_color": "#e0f2fe",
+      "shake": 0.24,
+      "sfx_on_word": [
+        { "word": "crack", "kind": "glass_crack", "volume": 0.85 },
+        { "word": "ripped", "kind": "air_rush", "volume": 0.72 }
+      ]
+    },
+    {
+      "theme": "dome_crack",
+      "speaker": "urgent",
+      "text": "Eli! The glass is shattering! Run!",
+      "camera": "crack_dramatic",
+      "action": "panic",
+      "player_x": 0.0,
+      "player_z": -0.5,
+      "face": "scared",
+      "shake": 0.28,
+      "sfx_list": [
+        { "kind": "glass_crack", "offset": 0.2, "volume": 0.82 },
+        { "kind": "bass_drop", "offset": 0.85, "volume": 0.85 }
+      ]
+    }
+  ],
+  "post_caption": "They told us never to climb the Glass Dome... Now I know why. Follow for Part 2! #roblox #robloxstory #mystery #storytime #reels",
+  "hashtags": ["#roblox", "#robloxstory", "#mystery", "#storytime", "#reels"]
+}

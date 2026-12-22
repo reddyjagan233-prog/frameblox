@@ -1,0 +1,184 @@
+{
+  "title": "The Glass Dome — Part 2",
+  "profile": "mystery_epic",
+  "theme": "dome_crack",
+  "player": {
+    "id": "player",
+    "name": "Eli",
+    "skin": "#f2cba5",
+    "shirt": "#2e7d32",
+    "outfit": "jacket_zip",
+    "outfit_accent": "#f8fafc",
+    "sleeve": "#256829",
+    "pants": "#4a301f",
+    "hair": "#8c4a20",
+    "hair_style": "spiky",
+    "cap": null,
+    "detailed_face": true,
+    "face": "scared",
+    "scale": 1.0
+  },
+  "friends": [
+    {
+      "id": "dad",
+      "name": "Dad",
+      "skin": "#e8be96",
+      "shirt": "#ea580c",
+      "outfit": "life_vest",
+      "outfit_secondary": "#1e3a8a",
+      "sleeve": "#1e3a8a",
+      "pants": "#334155",
+      "hair": "#3c2618",
+      "hair_style": "spiky",
+      "mustache": true,
+      "detailed_face": true,
+      "face": "angry_brows",
+      "scale": 1.05
+    },
+    {
+      "id": "mayor",
+      "name": "Mayor",
+      "skin": "#f0c8a0",
+      "shirt": "#172554",
+      "outfit": "suit_chain",
+      "outfit_accent": "#dc2626",
+      "pants": "#0f172a",
+      "hair": "#1f2937",
+      "mustache": true,
+      "detailed_face": true,
+      "face": "scared",
+      "scale": 1.04
+    }
+  ],
+  "segments": [
+    {
+      "theme": "dome_crack",
+      "speaker": "narrator",
+      "text": "The moment the glass shattered beneath my boots, I jumped straight for the rescue boat.",
+      "camera": "crack_dramatic",
+      "action": "brace_crack",
+      "player_x": 0.0,
+      "player_z": -0.5,
+      "face": "scared",
+      "flash": true,
+      "flash_color": "#e0f2fe",
+      "shake": 0.22,
+      "sfx_list": [
+        { "kind": "glass_crack", "offset": 0.0, "volume": 0.85 },
+        { "kind": "wind_howl", "offset": 0.35, "volume": 0.62 }
+      ]
+    },
+    {
+      "theme": "dome_overlook",
+      "speaker": "narrator",
+      "text": "My father caught me just as freezing ocean water blasted through the dome!",
+      "camera": "center_closeup",
+      "action": "walk",
+      "player_x": 28.0,
+      "player_z": 0.0,
+      "face": "scared",
+      "shake": 0.18,
+      "actors": {
+        "dad": { "x": 0.0, "z": 1.5, "action": "angry_wave", "face": "angry_brows", "yaw": 0.0 }
+      },
+      "sfx_on_word": [
+        { "word": "blasted", "kind": "air_rush", "volume": 0.78 }
+      ]
+    },
+    {
+      "theme": "dome_flooded_square",
+      "speaker": "narrator",
+      "text": "Down below, water poured into the town square while everyone raced for the bell tower.",
+      "camera": "dome_wide_up",
+      "action": "panic",
+      "player_x": 0.0,
+      "player_y": 2.4,
+      "player_z": 2.0,
+      "face": "scared",
+      "actors": {
+        "mayor": { "x": -3.2, "y": 2.4, "z": 1.5, "action": "panic", "face": "scared", "yaw": 0.2 }
+      },
+      "sfx_list": [
+        { "kind": "ocean_swell", "offset": 0.0, "volume": 0.75 },
+        { "kind": "bronze_bell", "offset": 0.4, "volume": 0.60 }
+      ]
+    },
+    {
+      "theme": "dome_bell",
+      "speaker": "narrator",
+      "text": "Ring the bell, screamed my father. It is the only signal the harbor towers hear!",
+      "camera": "bell_closeup",
+      "action": "walk",
+      "player_x": 24.0,
+      "player_z": 0.0,
+      "face": "determined",
+      "sfx_list": [
+        { "kind": "bronze_bell", "offset": 0.0, "volume": 0.85 },
+        { "kind": "bronze_bell", "offset": 1.1, "volume": 0.80 }
+      ]
+    },
+    {
+      "theme": "dome_overlook",
+      "speaker": "radio",
+      "text": "Wait—Eli! Look at the mayor's chain!",
+      "camera": "hero_closeup",
+      "action": "hold_radio",
+      "player_x": 0.0,
+      "player_z": 1.6,
+      "face": "shocked",
+      "music_pull": true,
+      "music_pull_floor": 0.14,
+      "sfx_list": [
+        { "kind": "radio_static", "offset": 0.0, "volume": 0.68 }
+      ]
+    },
+    {
+      "theme": "dome_flooded_square",
+      "speaker": "narrator",
+      "text": "I froze. The mayor wasn't running to the bell tower—he was holding a brass trigger!",
+      "camera": "center_closeup",
+      "action": "walk",
+      "player_x": 28.0,
+      "player_z": 0.0,
+      "face": "shocked",
+      "actors": {
+        "mayor": { "x": 0.0, "y": 2.9, "z": 1.4, "action": "hold_radio", "face": "determined", "yaw": 0.0 }
+      },
+      "sfx_list": [
+        { "kind": "bass_drop", "offset": 0.2, "volume": 0.80 }
+      ]
+    },
+    {
+      "theme": "dome_overlook",
+      "speaker": "urgent",
+      "text": "He didn't warn anyone! He cracked the dome on purpose!",
+      "camera": "center_closeup",
+      "action": "walk",
+      "player_x": 28.0,
+      "player_z": 0.0,
+      "face": "scared",
+      "shake": 0.18,
+      "actors": {
+        "dad": { "x": 0.0, "z": 1.6, "action": "hold_radio", "face": "angry_brows", "yaw": 0.0 }
+      }
+    },
+    {
+      "theme": "dome_overlook",
+      "speaker": "narrator",
+      "text": "Across the ocean, every single skyscraper roof suddenly lit up red. Follow for part three.",
+      "camera": "sunset_vista",
+      "action": "hold_radio",
+      "player_x": 0.0,
+      "player_z": 1.5,
+      "face": "shocked",
+      "flash": true,
+      "flash_color": "#ff2233",
+      "sfx_list": [
+        { "kind": "riser", "offset": 0.0, "volume": 0.65 },
+        { "kind": "bass_drop", "offset": 1.8, "volume": 0.85 }
+      ]
+    }
+  ],
+  "post_caption": "Wait—the MAYOR cracked the Glass Dome on purpose?! Follow for Part 3! #roblox #robloxstory #mystery #shorts",
+  "hashtags": ["#roblox", "#robloxstory", "#mystery", "#shorts"]
+}

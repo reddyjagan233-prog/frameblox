@@ -119,6 +119,49 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         out_path.write_text(header + "\n".join(lines) + "\n", encoding="utf-8")
         return out_path
 
+    if caption_style == "clean_yellow":
+        # Dg_IibAxa38 style: bold rounded yellow/white centered single word, thick black outline
+        cy_font = "Arial Black" if not font_name else font_name
+        cy_size = max(72, font_size)
+        cy_margin_v = margin_v if margin_v != 420 else int(height * 0.34)
+        primary = _hex_to_ass_bgr(highlight_hex or "#FFE600")
+        outline = _hex_to_ass_bgr(outline_hex)
+        header = f"""[Script Info]
+Title: Story Reels Clean Yellow Captions
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: {width}
+PlayResY: {height}
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Yellow,{cy_font},{cy_size},{primary},{primary},{outline},&H90000000&,-1,0,0,0,100,100,0,0,1,7,3,2,60,60,{cy_margin_v},1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+"""
+        lines = []
+        for seg in segments:
+            is_radio = seg.speaker in ("radio", "urgent")
+            radio_col = _hex_to_ass_bgr(seg.speaker_color or ("#38BDF8" if seg.speaker == "radio" else "#FF4D5A"))
+            for i, w in enumerate(seg.words):
+                raw = w.text.strip(".,;:\"'—-")
+                clean_key = raw.strip("!?").lower()
+                if not clean_key:
+                    continue
+                ev_start = w.start
+                if i + 1 < len(seg.words):
+                    ev_end = max(ev_start + 0.06, seg.words[i + 1].start)
+                else:
+                    ev_end = max(ev_start + 0.14, w.end + 0.08)
+                txt = _escape_ass(clean_key)
+                if is_radio:
+                    txt = f"{{\\c{radio_col}\\fscx108\\fscy108\\t(0,90,\\fscx100\\fscy100)}}{txt}"
+                lines.append(f"Dialogue: 1,{_ass_time(ev_start)},{_ass_time(ev_end)},Yellow,,0,0,0,,{txt}")
+        out_path.write_text(header + "\n".join(lines) + "\n", encoding="utf-8")
+        return out_path
+
     if caption_style == "clean_word":
         clean_font = "Arial" if font_name == "Arial Black" else font_name
         clean_size = max(72, font_size)

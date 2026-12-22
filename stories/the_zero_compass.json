@@ -1,0 +1,170 @@
+{
+  "title": "The Zero Compass",
+  "profile": "twist_30s",
+  "theme": "compass_classroom",
+  "player": {
+    "id": "player",
+    "name": "Milo",
+    "skin": "#f2cba5",
+    "shirt": "#334155",
+    "outfit": "hoodie",
+    "pants": "#1e293b",
+    "hair": "#3c2618",
+    "hair_style": "spiky",
+    "cap": null,
+    "detailed_face": true,
+    "face": "neutral",
+    "scale": 1.0
+  },
+  "friends": [
+    {
+      "id": "bully",
+      "name": "Rex",
+      "skin": "#ecc39b",
+      "shirt": "#dc2626",
+      "outfit": "jacket_zip",
+      "outfit_accent": "#111827",
+      "pants": "#0f172a",
+      "hair": "#1f2937",
+      "detailed_face": true,
+      "face": "angry_brows",
+      "scale": 1.04
+    },
+    {
+      "id": "champ",
+      "name": "Titan",
+      "skin": "#d6a47c",
+      "shirt": "#172554",
+      "outfit": "suit_chain",
+      "outfit_accent": "#facc15",
+      "pants": "#0f172a",
+      "hair": "#18181b",
+      "hair_style": "spiky",
+      "mustache": true,
+      "detailed_face": true,
+      "face": "angry_brows",
+      "scale": 1.18
+    }
+  ],
+  "segments": [
+    {
+      "theme": "compass_classroom",
+      "speaker": "narrator",
+      "text": "In this world, every kid gets a silver compass pointing to who can defeat them.",
+      "camera": "wide_group",
+      "action": "show_compass_silver",
+      "player_x": 0.0,
+      "player_z": 1.2,
+      "face": "neutral",
+      "sfx_list": [
+        { "kind": "compass_click", "offset": 0.8, "volume": 0.65 }
+      ]
+    },
+    {
+      "theme": "compass_classroom",
+      "speaker": "narrator",
+      "text": "Everyone's points to a rival. Except Milo's. His just spun at zero.",
+      "camera": "hero_closeup",
+      "action": "show_compass_silver",
+      "player_x": 0.0,
+      "player_z": 1.2,
+      "face": "curious",
+      "sfx_on_word": [
+        { "word": "zero", "kind": "compass_click", "volume": 0.7 }
+      ]
+    },
+    {
+      "theme": "compass_classroom",
+      "speaker": "rival",
+      "text": "Nobody even bothers to fight you!",
+      "camera": "center_closeup",
+      "action": "angry_wave",
+      "player_x": 28.0,
+      "player_z": 0.0,
+      "face": "neutral",
+      "actors": {
+        "bully": { "x": 0.0, "z": 1.4, "action": "angry_wave", "face": "angry_brows", "yaw": 0.0 }
+      }
+    },
+    {
+      "theme": "compass_classroom_broken",
+      "speaker": "narrator",
+      "text": "Then the undefeated champion smashed straight through our classroom door!",
+      "camera": "wide_group",
+      "action": "panic",
+      "player_x": 2.4,
+      "player_z": 1.0,
+      "face": "shocked",
+      "shake": 0.24,
+      "flash": true,
+      "flash_color": "#fde68a",
+      "actors": {
+        "champ": { "x": -3.2, "z": -1.5, "action": "walk", "face": "angry_brows", "yaw": 0.35 }
+      },
+      "sfx_on_word": [
+        { "word": "smashed", "kind": "door_smash", "volume": 0.85 }
+      ]
+    },
+    {
+      "theme": "compass_classroom_broken",
+      "speaker": "narrator",
+      "text": "Every single compass in the room snapped at him. Except Milo's.",
+      "camera": "hero_closeup",
+      "action": "show_compass_silver",
+      "player_x": 0.0,
+      "player_z": 1.2,
+      "face": "determined",
+      "sfx_list": [
+        { "kind": "compass_click", "offset": 0.4, "volume": 0.65 },
+        { "kind": "compass_click", "offset": 0.55, "volume": 0.65 },
+        { "kind": "compass_click", "offset": 0.70, "volume": 0.72 }
+      ]
+    },
+    {
+      "theme": "compass_classroom_broken",
+      "speaker": "narrator",
+      "text": "The giant marched to Milo, pulled out his golden compass, and dropped to one knee.",
+      "camera": "center_closeup",
+      "action": "walk",
+      "player_x": 28.0,
+      "player_z": 0.0,
+      "face": "determined",
+      "actors": {
+        "champ": { "x": 0.0, "z": 1.4, "action": "kneel", "face": "scared", "yaw": 0.0 }
+      },
+      "sfx_on_word": [
+        { "word": "golden", "kind": "compass_click", "volume": 0.78 },
+        { "word": "knee", "kind": "kneel_thud", "volume": 0.88 }
+      ]
+    },
+    {
+      "theme": "compass_classroom_broken",
+      "speaker": "narrator",
+      "text": "Milo didn't even blink.",
+      "camera": "hero_closeup",
+      "action": "stand_phone",
+      "player_x": 0.0,
+      "player_z": 1.2,
+      "face": "determined",
+      "music_pull": true,
+      "music_pull_floor": 0.08
+    },
+    {
+      "theme": "compass_classroom_broken",
+      "speaker": "whisper",
+      "text": "Now you know why mine never had to point.",
+      "camera": "hero_closeup",
+      "action": "stand_phone",
+      "player_x": 0.0,
+      "player_z": 1.2,
+      "face": "determined",
+      "music_pull": true,
+      "music_pull_floor": 0.06,
+      "sfx_list": [
+        { "kind": "piano_sting", "offset": 0.0, "volume": 0.78 }
+      ]
+    }
+  ],
+  "post_caption": "Milo's compass never pointed at anyone... until today. Watch till the end! #roblox #robloxstory #plottwist #shorts",
+  "hashtags": ["#roblox", "#robloxstory", "#plottwist", "#shorts"]
+}

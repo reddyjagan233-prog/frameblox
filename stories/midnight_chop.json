@@ -1,0 +1,267 @@
+{
+  "title": "Midnight Chop (CHOP! CHOP!)",
+  "profile": "comedy_drop",
+  "theme": "chop_alley",
+  "emphasize_words": ["CHOP"],
+  "player": {
+    "id": "player",
+    "name": "Chef",
+    "skin": "#f2cba5",
+    "shirt": "#f8fafc",
+    "outfit": "jacket_zip",
+    "outfit_accent": "#ef4444",
+    "sleeve": "#e2e8f0",
+    "pants": "#1e293b",
+    "hair": "#3c2618",
+    "headband": "#facc15",
+    "detailed_face": true,
+    "face": "happy",
+    "scale": 1.0
+  },
+  "friends": [
+    {
+      "id": "manager",
+      "name": "Manager",
+      "skin": "#ecc39b",
+      "shirt": "#172554",
+      "outfit": "suit_chain",
+      "outfit_accent": "#a855f7",
+      "pants": "#0f172a",
+      "hair": "#475569",
+      "mustache": true,
+      "detailed_face": true,
+      "face": "angry_brows",
+      "scale": 1.08
+    },
+    {
+      "id": "baker",
+      "name": "Baker",
+      "skin": "#f5d3b3",
+      "shirt": "#ea580c",
+      "outfit": "hoodie",
+      "pants": "#334155",
+      "hair": "#92400e",
+      "detailed_face": true,
+      "face": "happy",
+      "scale": 1.0
+    },
+    {
+      "id": "grandma",
+      "name": "Grandma",
+      "skin": "#f5d3b3",
+      "shirt": "#db2777",
+      "outfit": "villager",
+      "pants": "#64748b",
+      "hair": "#e2e8f0",
+      "bun": true,
+      "detailed_face": true,
+      "face": "happy",
+      "scale": 0.94
+    }
+  ],
+  "segments": [
+    {
+      "theme": "chop_alley",
+      "speaker": "narrator",
+      "text": "In this town, everybody sleeps in silence after midnight. Except me.",
+      "camera": "wide_group",
+      "action": "chop_fast",
+      "player_x": 0.0,
+      "player_z": 1.2,
+      "face": "happy"
+    },
+    {
+      "theme": "chop_alley",
+      "speaker": "chant",
+      "text": "CHOP CHOP CHOP! CHOP CHOP CHOP!",
+      "chant_burst": { "word": "chop", "groups": 2, "per_group": 3, "step_s": 0.20, "group_gap_s": 0.37, "rate": "+34%", "pitch": "+10Hz" },
+      "camera": "hero_closeup",
+      "action": "chop_fast",
+      "player_x": 0.0,
+      "player_z": 1.2,
+      "face": "happy",
+      "shake": 0.16,
+      "sfx_on_word": [
+        { "word": "chop", "kind": "chop", "all": true, "volume": 0.65 }
+      ]
+    },
+    {
+      "theme": "chop_alley",
+      "speaker": "narrator",
+      "text": "Every night at four AM, I practiced slicing onions right behind the quietest hotel.",
+      "camera": "orbit",
+      "action": "chop_fast",
+      "player_x": 0.0,
+      "player_z": 1.2,
+      "face": "happy"
+    },
+    {
+      "theme": "chop_alley",
+      "speaker": "rival",
+      "text": "Bro, stop! My guests can't even sleep!",
+      "camera": "center_closeup",
+      "action": "walk",
+      "player_x": 28.0,
+      "player_z": 0.0,
+      "face": "happy",
+      "music_cut": true,
+      "music_cut_floor": 0.0,
+      "shake": 0.14,
+      "actors": {
+        "manager": { "x": 0.0, "z": 1.2, "action": "angry_wave", "face": "angry_brows", "yaw": 0.0 }
+      },
+      "sfx_list": [
+        { "kind": "window_slam", "offset": 0.0, "volume": 0.62 }
+      ]
+    },
+    {
+      "theme": "chop_alley",
+      "speaker": "narrator",
+      "text": "So I stared straight up and chopped even louder.",
+      "camera": "hero_closeup",
+      "action": "chop_fast",
+      "player_x": 0.0,
+      "player_z": 1.2,
+      "face": "determined"
+    },
+    {
+      "theme": "chop_alley",
+      "speaker": "chant",
+      "text": "CHOP CHOP CHOP! CHOP CHOP CHOP!",
+      "chant_burst": { "word": "chop", "groups": 2, "per_group": 3, "step_s": 0.20, "group_gap_s": 0.37, "rate": "+34%", "pitch": "+12Hz" },
+      "camera": "hero_closeup",
+      "action": "chop_fast",
+      "player_x": 0.0,
+      "player_z": 1.2,
+      "face": "happy",
+      "shake": 0.20,
+      "sfx_on_word": [
+        { "word": "chop", "kind": "chop", "all": true, "volume": 0.72 }
+      ]
+    },
+    {
+      "theme": "chop_alley",
+      "speaker": "narrator",
+      "text": "He didn't yell back. He pulled out his phone and hit record.",
+      "camera": "center_closeup",
+      "action": "walk",
+      "player_x": 28.0,
+      "player_z": 0.0,
+      "face": "happy",
+      "actors": {
+        "manager": { "x": 0.0, "z": 1.2, "action": "film_phone", "face": "happy", "yaw": 0.0 }
+      },
+      "sfx_on_word": [
+        { "word": "record", "kind": "phone_beep", "volume": 0.70 }
+      ]
+    },
+    {
+      "theme": "chop_bakery",
+      "speaker": "narrator",
+      "text": "The next night, my onions went viral! Even the baker remixed his rolling pin!",
+      "camera": "wide_group",
+      "action": "chop_fast",
+      "player_x": -1.8,
+      "player_z": 0.8,
+      "face": "happy",
+      "drop_start": true,
+      "flash": true,
+      "flash_color": "#facc15",
+      "shake": 0.20,
+      "actors": {
+        "baker": { "x": 2.2, "z": 0.8, "action": "jump_joy", "face": "happy", "yaw": -0.2 }
+      },
+      "sfx_list": [
+        { "kind": "bass_drop", "offset": 0.0, "volume": 0.80 }
+      ]
+    },
+    {
+      "theme": "sky_podium",
+      "speaker": "narrator",
+      "text": "Grandma chopped in her sleep and the mayor stopped his speech to hit the beat!",
+      "camera": "dramatic_zoom",
+      "action": "lunge_huss",
+      "player_x": 0.0,
+      "player_y": 2.4,
+      "player_z": -3.2,
+      "face": "happy",
+      "actors": {
+        "grandma": { "x": 2.8, "y": 2.4, "z": -3.2, "action": "chop_fast", "face": "happy", "yaw": -0.2 }
+      },
+      "sfx_list": [
+        { "kind": "mic_tap", "offset": 0.45, "volume": 0.58 }
+      ]
+    },
+    {
+      "theme": "sky_lobby",
+      "speaker": "narrator",
+      "text": "And at four AM, four dogs lined up outside my kitchen door!",
+      "camera": "dogs_ramp",
+      "action": "jump_joy",
+      "player_x": -3.8,
+      "player_z": -1.5,
+      "face": "happy",
+      "show_dogs": true,
+      "sfx_list": [
+        { "kind": "dog_bark", "offset": 0.55, "volume": 0.62 },
+        { "kind": "dog_bark", "offset": 1.15, "volume": 0.58 }
+      ]
+    },
+    {
+      "theme": "chop_rooftop",
+      "speaker": "narrator",
+      "text": "By Friday, the hotel threw a rooftop party—and the music stopped cold the second I walked in.",
+      "camera": "wide_group",
+      "action": "chop_fast",
+      "player_x": 0.0,
+      "player_z": 1.2,
+      "face": "happy",
+      "music_cut": true,
+      "music_cut_floor": 0.0,
+      "sfx_on_word": [
+        { "word": "stopped", "kind": "record_scratch", "offset": -0.05, "volume": 0.78 },
+        { "word": "cold", "kind": "crowd_gasp", "volume": 0.58 }
+      ]
+    },
+    {
+      "theme": "chop_rooftop",
+      "speaker": "narrator",
+      "text": "400 guests waited for one thing. So I gave them what they wanted.",
+      "camera": "hero_closeup",
+      "action": "chop_fast",
+      "player_x": 0.0,
+      "player_z": 1.2,
+      "face": "happy",
+      "music_cut": true,
+      "music_cut_floor": 0.0
+    },
+    {
+      "theme": "chop_rooftop",
+      "speaker": "chant",
+      "text": "CHOP CHOP CHOP! CHOP CHOP CHOP!",
+      "chant_burst": { "word": "chop", "groups": 2, "per_group": 3, "step_s": 0.20, "group_gap_s": 0.37, "rate": "+34%", "pitch": "+12Hz" },
+      "camera": "wide_group",
+      "action": "chop_fast",
+      "player_x": 0.0,
+      "player_z": 1.2,
+      "face": "happy",
+      "flash": true,
+      "flash_color": "#ec4899",
+      "shake": 0.24,
+      "music_cut": false,
+      "actors": {
+        "manager": { "x": -3.2, "z": 1.2, "action": "jump_joy", "face": "happy", "yaw": 0.25 },
+        "baker": { "x": 3.2, "z": 1.2, "action": "jump_joy", "face": "happy", "yaw": -0.25 }
+      },
+      "sfx_on_word": [
+        { "word": "chop", "kind": "chop", "all": true, "volume": 0.72 }
+      ],
+      "sfx_list": [
+        { "kind": "bass_drop", "offset": 0.0, "volume": 0.75 },
+        { "kind": "crowd_cheer", "offset": 0.15, "volume": 0.65 }
+      ]
+    }
+  ],
+  "post_caption": "4:00 AM behind the quietest hotel... CHOP! CHOP! CHOP! Would you wake up or join the party? #roblox #robloxstory #comedy #shorts",
+  "hashtags": ["#roblox", "#robloxstory", "#comedy", "#shorts"]
+}

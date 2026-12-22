@@ -162,6 +162,43 @@ def generate_music_bed(
             val = (pad * 0.42 + ost + drum) * act_gain
             left[i] = val * 0.96
             right[i] = val * 0.92 + ost * 0.22
+    elif mood_key == "mystery_epic":
+        # Cinematic mystery-adventure score: haunting music-box/piano pulse -> climbing tension -> huge sunset twist swell!
+        chords = [
+            [146.83, 174.61, 220.00],  # Dm
+            [116.54, 146.83, 174.61],  # Bb
+            [130.81, 164.81, 196.00],  # C
+            [110.00, 130.81, 164.81],  # Am
+        ]
+        bar_s = 3.2
+        for i in range(n_samples):
+            t = i / SAMPLE_RATE
+            prog = min(1.0, t / max(1.0, duration))
+            ch = chords[int(t / bar_s) % len(chords)]
+            # Lush warm cinematic pad
+            pad = sum(
+                math.sin(2.0 * math.pi * f * t) + 0.42 * math.sin(2.0 * math.pi * (f * 2.004) * t)
+                for f in ch
+            ) / 4.4
+            # Delicate twinkling mystery arpeggio
+            step_s = 0.40 if prog < 0.6 else 0.26
+            st = t % step_s
+            af = ch[int(t / step_s) % 3] * (2.0 if prog < 0.7 else 4.0)
+            arp = 0.14 * math.exp(-st * 6.2) * (math.sin(2.0 * math.pi * af * st) + 0.3 * math.sin(2.0 * math.pi * af * 2.0 * st))
+            # Deep dramatic sub pulse enters during climb/reveal
+            sub = 0.0
+            if prog > 0.25:
+                sub = min(1.0, (prog - 0.25) * 1.8) * 0.24 * math.sin(2.0 * math.pi * (ch[0] * 0.5) * t)
+            # Heavy cinematic war-drum heartbeat on final act
+            boom = 0.0
+            if prog > 0.62:
+                bt = t % 0.80
+                if bt < 0.32:
+                    boom = min(1.0, (prog - 0.62) * 2.8) * 0.36 * math.exp(-bt * 9.5) * math.sin(2.0 * math.pi * (92.0 * math.exp(-bt * 8.0) + 34.0) * bt)
+            gain = 0.58 + 0.62 * (prog ** 1.15)
+            val = (pad * 0.45 + arp + sub + boom) * gain
+            left[i] = val + arp * 0.15
+            right[i] = val - arp * 0.12
     elif mood_key == "twist_tension":
         # Clean driving dark-pop / piano-string arpeggio build (suspenseful, not screechy)
         chords = [
@@ -756,6 +793,97 @@ def generate_sfx_wav(out_wav: Path, kind: str = "boom") -> Path:
             math.exp(-(i / SAMPLE_RATE) * 1.9) * sum(math.sin(2.0 * math.pi * f * (i / SAMPLE_RATE)) for f in freqs) / 4.2
             for i in range(n)
         ]
+        return _write_stereo_wav(out_wav, samples)
+
+    if k == "radio_static":
+        # Crisp walkie-talkie squelch open + static crackle
+        dur = 0.52
+        n = int(SAMPLE_RATE * dur)
+        rng = random.Random(211)
+        samples, lp = [], 0.0
+        for i in range(n):
+            t = i / SAMPLE_RATE
+            env = (0.35 + 0.65 * math.exp(-t * 10.0)) * (1.0 - max(0.0, (t - 0.44) / 0.08))
+            chirp = 0.35 * math.exp(-t * 48.0) * math.sin(2.0 * math.pi * 1680.0 * t)
+            lp = lp + 0.32 * (rng.uniform(-1.0, 1.0) - lp)
+            samples.append(math.tanh(1.6 * (chirp + lp * 0.45 * env)))
+        return _write_stereo_wav(out_wav, samples)
+
+    if k == "bronze_bell":
+        # Deep majestic European town bell toll!
+        dur = 2.6
+        n = int(SAMPLE_RATE * dur)
+        samples = []
+        for i in range(n):
+            t = i / SAMPLE_RATE
+            env = math.exp(-t * 1.45) * min(1.0, t / 0.015)
+            s = (
+                0.42 * math.sin(2.0 * math.pi * 220.0 * t)
+                + 0.30 * math.sin(2.0 * math.pi * 440.0 * t)
+                + 0.22 * math.sin(2.0 * math.pi * 523.25 * t)
+                + 0.16 * math.sin(2.0 * math.pi * 659.25 * t)
+                + 0.10 * math.sin(2.0 * math.pi * 884.0 * t)
+            )
+            samples.append(s * env * 0.92)
+        return _write_stereo_wav(out_wav, samples)
+
+    if k == "wind_howl":
+        dur = 2.4
+        n = int(SAMPLE_RATE * dur)
+        rng = random.Random(223)
+        samples, lp = [], 0.0
+        for i in range(n):
+            t = i / SAMPLE_RATE
+            p = t / dur
+            env = math.sin(math.pi * p) ** 0.85
+            alpha = 0.04 + 0.12 * (0.5 + 0.5 * math.sin(2.0 * math.pi * 0.9 * t))
+            lp = lp + alpha * (rng.uniform(-1.0, 1.0) - lp)
+            whistle = 0.08 * math.sin(2.0 * math.pi * (380.0 + 160.0 * math.sin(2.0 * math.pi * 0.5 * t)) * t)
+            samples.append((lp * 0.72 + whistle) * env * 0.75)
+        return _write_stereo_wav(out_wav, samples)
+
+    if k == "glass_crack":
+        # Sharp high-frequency shatter/crack + booming structural groan
+        dur = 1.15
+        n = int(SAMPLE_RATE * dur)
+        rng = random.Random(229)
+        samples = []
+        for i in range(n):
+            t = i / SAMPLE_RATE
+            snap = 0.82 * math.exp(-t * 36.0) * rng.uniform(-1.0, 1.0)
+            shards = (
+                0.30 * math.exp(-t * 14.0) * math.sin(2.0 * math.pi * 3420.0 * t)
+                + 0.25 * math.exp(-max(0.0, t - 0.05) * 18.0) * (math.sin(2.0 * math.pi * 4890.0 * t) if t > 0.05 else 0.0)
+                + 0.22 * math.exp(-max(0.0, t - 0.11) * 15.0) * (math.sin(2.0 * math.pi * 2780.0 * t) if t > 0.11 else 0.0)
+            )
+            groan = 0.55 * math.exp(-t * 3.8) * math.sin(2.0 * math.pi * (86.0 * math.exp(-t * 4.0) + 32.0) * t)
+            samples.append(math.tanh(1.7 * (snap + shards + groan)))
+        return _write_stereo_wav(out_wav, samples)
+
+    if k == "air_rush":
+        dur = 2.0
+        n = int(SAMPLE_RATE * dur)
+        rng = random.Random(239)
+        samples, lp = [], 0.0
+        for i in range(n):
+            t = i / SAMPLE_RATE
+            p = t / dur
+            env = min(1.0, t / 0.18) * (1.0 - max(0.0, (p - 0.72) / 0.28))
+            lp = lp + (0.08 + 0.34 * p) * (rng.uniform(-1.0, 1.0) - lp)
+            samples.append(math.tanh(1.6 * lp) * env * 0.82)
+        return _write_stereo_wav(out_wav, samples)
+
+    if k == "ocean_swell":
+        dur = 2.4
+        n = int(SAMPLE_RATE * dur)
+        rng = random.Random(241)
+        samples, lp = [], 0.0
+        for i in range(n):
+            t = i / SAMPLE_RATE
+            p = t / dur
+            env = math.sin(math.pi * p) ** 0.7
+            lp = lp + 0.065 * (rng.uniform(-1.0, 1.0) - lp)
+            samples.append(lp * env * 0.72)
         return _write_stereo_wav(out_wav, samples)
 
     if k == "bass_drop":

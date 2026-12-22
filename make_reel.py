@@ -345,6 +345,12 @@ def build_reel(
     print("[mux] Burning captions & encoding final Reels MP4...", flush=True)
     esc_ass = _ffmpeg_escape_sub_path(ass_path)
     out_mp4.parent.mkdir(parents=True, exist_ok=True)
+    from render_3d import has_nvenc
+    mux_vcodec = (
+        ["-c:v", "h264_nvenc", "-preset", "p4", "-rc", "vbr", "-cq", "23", "-b:v", "0"]
+        if has_nvenc()
+        else ["-c:v", "libx264", "-preset", "fast", "-crf", "22"]
+    )
     subprocess.run(
         [
             "ffmpeg",
@@ -359,12 +365,7 @@ def build_reel(
             "0:v",
             "-map",
             "1:a",
-            "-c:v",
-            "libx264",
-            "-preset",
-            "fast",
-            "-crf",
-            "20",
+            *mux_vcodec,
             "-pix_fmt",
             "yuv420p",
             "-c:a",

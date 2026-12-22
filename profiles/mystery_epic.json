@@ -1,0 +1,45 @@
+{
+  "name": "mystery_epic",
+  "reference": "Dg_IibAxa38",
+  "description": "Cinematic mystery-adventure Reel with rich crowded worlds, painted outfits, 3 rules, walkie-talkie radio voice clue, climb montage, massive world-flip twist, and cliffhanger.",
+  "target_duration_s": [65, 165],
+  "target_shot_s": 2.6,
+  "mood": "mystery_epic",
+  "music_volume": 0.25,
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "pause_s": 0.08,
+  "trim_silence": true,
+  "caption_style": "clean_yellow",
+  "font_name": "Arial Black",
+  "font_size": 86,
+  "margin_v": 660,
+  "text_color": "#FFFFFF",
+  "outline_color": "#000000",
+  "highlight_color": "#FFE600",
+  "show_chat": false,
+  "show_nametags": false,
+  "show_progress": false,
+  "show_vignette": false,
+  "show_speaker_label": false,
+  "auto_cuts": false,
+  "auto_sfx": true,
+  "anim_speed": 1.0,
+  "speakers": {
+    "narrator": {
+      "preset": "narrator_cinema",
+      "name": "Narrator",
+      "color": "#FFE600"
+    },
+    "radio": {
+      "preset": "radio_fx",
+      "name": "Radio",
+      "color": "#38BDF8"
+    },
+    "urgent": {
+      "preset": "shout_urgent",
+      "name": "Dad",
+      "color": "#FF4D5A"
+    }
+  }
+}

@@ -106,6 +106,47 @@ VOICE_PRESETS = {
             "volume=1.18",
         ],
     },
+    "narrator_cinema": {
+        "voice": "en-US-AndrewNeural",
+        "rate": "+6%",
+        "pitch": "-1Hz",
+        "fx": [
+            "highpass=f=68",
+            "equalizer=f=165:width_type=o:width=1.3:g=3.2",
+            "equalizer=f=3100:width_type=o:width=1.5:g=2.0",
+            "equalizer=f=6800:width_type=o:width=1.8:g=-2.2",
+            "lowpass=f=12800",
+            "acompressor=threshold=-20dB:ratio=2.8:attack=11:release=150:makeup=2.6",
+        ],
+    },
+    "radio_fx": {
+        "voice": "en-US-ChristopherNeural",
+        "rate": "-4%",
+        "pitch": "-6Hz",
+        # Authentic walkie-talkie radio filter: tight bandpass + grit + punch!
+        "fx": [
+            "highpass=f=380",
+            "lowpass=f=3400",
+            "equalizer=f=1500:width_type=o:width=1.2:g=4.2",
+            "acrusher=level_in=1.2:level_out=0.9:bits=9:mode=log:aa=1",
+            "acompressor=threshold=-22dB:ratio=4.5:attack=4:release=95:makeup=4.2",
+            "aecho=0.7:0.5:22:0.16",
+            "volume=1.12",
+        ],
+    },
+    "shout_urgent": {
+        "voice": "en-US-ChristopherNeural",
+        "rate": "+16%",
+        "pitch": "+8Hz",
+        # Intense screaming-through-radio climax urgency!
+        "fx": [
+            "highpass=f=360",
+            "lowpass=f=3600",
+            "equalizer=f=2100:width_type=o:width=1.2:g=5.5",
+            "acompressor=threshold=-20dB:ratio=5.2:attack=3:release=85:makeup=4.8",
+            "volume=1.22",
+        ],
+    },
 }
 
 
