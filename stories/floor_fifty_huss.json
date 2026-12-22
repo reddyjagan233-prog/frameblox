@@ -1,0 +1,470 @@
+{
+  "title": "Floor Fifty (HUSS! HUSS! HUSS!)",
+  "profile": "comedy_drop",
+  "theme": "sky_lobby",
+  "emphasize_words": ["HUSS"],
+  "player": {
+    "id": "player",
+    "name": "HussHero",
+    "skin": "#f2cba5",
+    "shirt": "#ef4444",
+    "pants": "#1e293b",
+    "hair": "#3c2618",
+    "cap": null,
+    "headband": "#dc2626",
+    "face": "happy_arcs",
+    "scale": 1.0
+  },
+  "friends": [
+    {
+      "id": "boss",
+      "name": "Boss",
+      "skin": "#ecc39b",
+      "shirt": "#1e293b",
+      "pants": "#0f172a",
+      "hair": "#475569",
+      "cap": "#f59e0b",
+      "face": "angry_brows",
+      "scale": 1.08
+    },
+    {
+      "id": "worker1",
+      "name": "Worker",
+      "skin": "#f5d3b3",
+      "shirt": "#3b82f6",
+      "pants": "#334155",
+      "hair": "#3f2e22",
+      "face": "neutral",
+      "scale": 1.0
+    },
+    {
+      "id": "worker2",
+      "name": "Commuter",
+      "skin": "#d6a47c",
+      "shirt": "#0ea5e9",
+      "pants": "#1e293b",
+      "hair": "#1f2937",
+      "face": "neutral",
+      "scale": 0.98
+    },
+    {
+      "id": "grandma",
+      "name": "Grandma",
+      "skin": "#f5d3b3",
+      "shirt": "#f472b6",
+      "pants": "#94a3b8",
+      "hair": "#e2e8f0",
+      "bun": true,
+      "face": "happy_arcs",
+      "scale": 0.95
+    },
+    {
+      "id": "barista",
+      "name": "Barista",
+      "skin": "#e8be96",
+      "shirt": "#15803d",
+      "pants": "#1e293b",
+      "hair": "#451a03",
+      "cap": "#166534",
+      "face": "happy_arcs",
+      "scale": 1.0
+    },
+    {
+      "id": "mayor",
+      "name": "Mayor",
+      "skin": "#f0c8a0",
+      "shirt": "#1d4ed8",
+      "pants": "#0f172a",
+      "hair": "#94a3b8",
+      "face": "happy_arcs",
+      "scale": 1.04
+    }
+  ],
+  "segments": [
+    {
+      "theme": "sky_lobby",
+      "speaker": "narrator",
+      "text": "In this town, nobody takes the stairs.",
+      "camera": "sky_lobby_wide",
+      "action": "stand_phone",
+      "player_x": -4.2,
+      "player_z": -3.0,
+      "face": "neutral",
+      "actors": {
+        "worker1": { "x": -4.2, "z": 0.5, "action": "stand_phone", "face": "neutral", "yaw": 3.14 },
+        "worker2": { "x": -4.2, "z": 3.5, "action": "stand_phone", "face": "neutral", "yaw": 3.14 }
+      },
+      "sfx_list": [
+        { "kind": "elevator_ding", "offset": 0.15, "volume": 0.36 }
+      ]
+    },
+    {
+      "theme": "sky_lobby",
+      "speaker": "narrator",
+      "text": "Except me.",
+      "camera": "hero_closeup",
+      "action": "stair_huss",
+      "player_x": 6.4,
+      "player_z": -1.5,
+      "face": "happy_arcs",
+      "pause_after": 0.04
+    },
+    {
+      "theme": "sky_stairwell",
+      "speaker": "chant",
+      "text": "HUSS HUSS HUSS! HUSS HUSS HUSS!",
+      "chant_burst": { "word": "huss", "groups": 2, "per_group": 3, "step_s": 0.20, "group_gap_s": 0.37, "rate": "+34%", "pitch": "+12Hz" },
+      "camera": "stair_side",
+      "action": "stair_huss",
+      "player_x": 1.8,
+      "player_y": 0.8,
+      "player_z": 4.2,
+      "face": "happy_arcs",
+      "shake": 0.16,
+      "pause_after": 0.08,
+      "sfx_on_word": [
+        { "word": "huss", "kind": "stair_step", "all": true, "volume": 0.48 }
+      ]
+    },
+    {
+      "theme": "sky_lobby",
+      "speaker": "narrator",
+      "text": "Every morning, the entire city waits twenty minutes for the golden elevator.",
+      "camera": "wide_group",
+      "action": "stand_phone",
+      "player_x": -4.2,
+      "player_z": -2.0,
+      "face": "neutral",
+      "actors": {
+        "worker1": { "x": -2.4, "z": 1.0, "action": "stand_phone", "face": "neutral", "yaw": 3.14 },
+        "worker2": { "x": -5.8, "z": 1.2, "action": "stand_phone", "face": "neutral", "yaw": 3.14 }
+      }
+    },
+    {
+      "theme": "sky_stairwell",
+      "speaker": "narrator",
+      "text": "I just hit the glass stairwell right next to it.",
+      "camera": "stair_race",
+      "action": "stair_huss",
+      "player_x": 1.8,
+      "player_y": 2.2,
+      "player_z": 1.0,
+      "face": "happy_arcs",
+      "sfx_list": [
+        { "kind": "stair_step", "offset": 0.25, "volume": 0.45 },
+        { "kind": "stair_step", "offset": 0.70, "volume": 0.45 },
+        { "kind": "stair_step", "offset": 1.15, "volume": 0.45 }
+      ]
+    },
+    {
+      "theme": "sky_stairwell",
+      "speaker": "narrator",
+      "text": "Floor ten. Floor twenty. Floor forty.",
+      "camera": "follow_run",
+      "action": "stair_huss",
+      "player_x": 1.8,
+      "player_y": 4.2,
+      "player_z": -3.2,
+      "face": "happy_arcs",
+      "sfx_on_word": [
+        { "word": "ten", "kind": "stair_step", "volume": 0.58 },
+        { "word": "twenty", "kind": "stair_step", "volume": 0.62 },
+        { "word": "forty", "kind": "stair_step", "volume": 0.68 }
+      ]
+    },
+    {
+      "theme": "sky_stairwell",
+      "speaker": "narrator",
+      "text": "Same beat every single day.",
+      "camera": "low_angle",
+      "action": "stair_huss",
+      "player_x": 1.8,
+      "player_y": 6.4,
+      "player_z": -7.5,
+      "face": "happy_arcs"
+    },
+    {
+      "theme": "sky_elevator",
+      "speaker": "narrator",
+      "text": "Until the grumpy tower boss leaned out on floor thirty.",
+      "camera": "elevator_door",
+      "action": "stand_phone",
+      "player_x": -3.4,
+      "player_z": -2.5,
+      "face": "neutral",
+      "actors": {
+        "boss": { "x": 0.0, "z": 0.6, "action": "lean_yell", "face": "angry_brows", "yaw": 0.0 }
+      },
+      "sfx_list": [
+        { "kind": "elevator_slide", "offset": 0.25, "volume": 0.58 }
+      ]
+    },
+    {
+      "theme": "sky_elevator",
+      "speaker": "rival",
+      "text": "Bro, stop! My knees hurt just watching you!",
+      "camera": "elevator_door",
+      "action": "walk",
+      "player_x": 14.0,
+      "player_z": -2.0,
+      "face": "neutral",
+      "shake": 0.14,
+      "music_cut": true,
+      "music_cut_floor": 0.0,
+      "pause_after": 0.14,
+      "actors": {
+        "boss": { "x": 0.0, "z": 0.6, "action": "angry_wave", "face": "angry_brows", "yaw": 0.0 }
+      },
+      "sfx_list": [
+        { "kind": "window_slam", "offset": 0.0, "volume": 0.55 }
+      ]
+    },
+    {
+      "theme": "sky_stairwell",
+      "speaker": "narrator",
+      "text": "So I took three steps at a time and went even louder.",
+      "camera": "stair_side",
+      "action": "stair_huss",
+      "player_x": 1.8,
+      "player_y": 3.0,
+      "player_z": 0.5,
+      "face": "smug"
+    },
+    {
+      "theme": "sky_stairwell",
+      "speaker": "chant",
+      "text": "HUSS HUSS HUSS! HUSS HUSS HUSS!",
+      "chant_burst": { "word": "huss", "groups": 2, "per_group": 3, "step_s": 0.20, "group_gap_s": 0.37, "rate": "+34%", "pitch": "+12Hz" },
+      "camera": "hero_closeup",
+      "action": "stair_huss",
+      "player_x": 1.8,
+      "player_y": 4.2,
+      "player_z": -1.5,
+      "face": "happy_arcs",
+      "shake": 0.18,
+      "sfx_on_word": [
+        { "word": "huss", "kind": "stair_step", "all": true, "volume": 0.52 }
+      ]
+    },
+    {
+      "theme": "sky_elevator",
+      "speaker": "narrator",
+      "text": "He didn't even close the door.",
+      "camera": "elevator_door",
+      "action": "stand_phone",
+      "player_x": -3.4,
+      "player_z": -3.0,
+      "face": "neutral",
+      "actors": {
+        "boss": { "x": 0.0, "z": 0.6, "action": "film_phone", "face": "neutral", "yaw": 0.0 }
+      }
+    },
+    {
+      "theme": "sky_elevator",
+      "speaker": "narrator",
+      "text": "He just lifted his phone and hit record.",
+      "camera": "elevator_door",
+      "action": "walk",
+      "player_x": 14.0,
+      "player_z": -2.0,
+      "face": "neutral",
+      "pause_after": 0.16,
+      "actors": {
+        "boss": { "x": 0.0, "z": 0.6, "action": "film_phone", "face": "happy_arcs", "yaw": 0.0 }
+      },
+      "sfx_on_word": [
+        { "word": "record", "kind": "phone_beep", "volume": 0.70 }
+      ]
+    },
+    {
+      "theme": "sky_office",
+      "speaker": "narrator",
+      "text": "By lunchtime, the whole city lost its mind!",
+      "camera": "wide_group",
+      "action": "lunge_huss",
+      "player_x": 0.0,
+      "player_z": 0.5,
+      "face": "happy_arcs",
+      "drop_start": true,
+      "flash": true,
+      "flash_color": "#facc15",
+      "shake": 0.22,
+      "actors": {
+        "worker1": { "x": -5.0, "z": 0.2, "action": "jump_joy", "face": "happy_arcs", "yaw": 0.15 },
+        "worker2": { "x": 5.0, "z": 0.2, "action": "jump_joy", "face": "happy_arcs", "yaw": -0.15 }
+      },
+      "sfx_list": [
+        { "kind": "bass_drop", "offset": 0.0, "volume": 0.78 }
+      ]
+    },
+    {
+      "theme": "sky_office",
+      "speaker": "narrator",
+      "text": "Office workers started hussing past their cubicles.",
+      "camera": "orbit",
+      "action": "stair_huss",
+      "player_x": -1.5,
+      "player_z": 0.8,
+      "face": "happy_arcs",
+      "actors": {
+        "worker1": { "x": 3.2, "z": -0.8, "action": "lunge_huss", "face": "happy_arcs", "yaw": -0.3 }
+      }
+    },
+    {
+      "theme": "sky_cafe",
+      "speaker": "narrator",
+      "text": "The barista took orders mid lunge.",
+      "camera": "dramatic_zoom",
+      "action": "lunge_huss",
+      "player_x": 0.0,
+      "player_z": -0.5,
+      "face": "happy_arcs",
+      "actors": {
+        "barista": { "x": 2.4, "z": -4.2, "action": "jump_joy", "face": "happy_arcs", "yaw": 0.0 }
+      },
+      "sfx_list": [
+        { "kind": "espresso_hiss", "offset": 0.55, "volume": 0.48 }
+      ]
+    },
+    {
+      "theme": "sky_escalator",
+      "speaker": "narrator",
+      "text": "Grandma speed walked the wrong way up the escalator.",
+      "camera": "low_angle",
+      "action": "stair_huss",
+      "player_x": 0.0,
+      "player_y": 1.6,
+      "player_z": 2.2,
+      "face": "happy_arcs",
+      "actors": {
+        "grandma": { "x": 0.0, "y": 3.2, "z": -1.8, "action": "stair_huss", "face": "happy_arcs", "yaw": 0.0 }
+      }
+    },
+    {
+      "theme": "sky_podium",
+      "speaker": "narrator",
+      "text": "Even the mayor hussed right up the podium.",
+      "camera": "dramatic_zoom",
+      "action": "lunge_huss",
+      "player_x": 0.0,
+      "player_y": 2.4,
+      "player_z": -3.2,
+      "face": "happy_arcs",
+      "actors": {
+        "mayor": { "x": 2.6, "y": 2.4, "z": -3.2, "action": "wave", "face": "happy_arcs", "yaw": -0.2 }
+      },
+      "sfx_list": [
+        { "kind": "mic_tap", "offset": 0.45, "volume": 0.58 }
+      ]
+    },
+    {
+      "theme": "sky_lobby",
+      "speaker": "narrator",
+      "text": "And four dogs started racing the lobby ramp!",
+      "camera": "dogs_ramp",
+      "action": "jump_joy",
+      "player_x": -3.8,
+      "player_z": -1.5,
+      "face": "happy_arcs",
+      "show_dogs": true,
+      "sfx_list": [
+        { "kind": "dog_bark", "offset": 0.55, "volume": 0.62 },
+        { "kind": "dog_bark", "offset": 1.15, "volume": 0.58 }
+      ]
+    },
+    {
+      "theme": "sky_rooftop",
+      "speaker": "narrator",
+      "text": "The next Monday, the golden elevator finally broke right before the rooftop meeting.",
+      "camera": "rooftop_tape",
+      "action": "panic",
+      "player_x": -2.2,
+      "player_z": -1.5,
+      "face": "shocked",
+      "shake": 0.16,
+      "actors": {
+        "boss": { "x": 2.4, "z": -1.2, "action": "panic", "face": "scared", "yaw": -0.2 }
+      },
+      "sfx_on_word": [
+        { "word": "broke", "kind": "elevator_break", "volume": 0.72 }
+      ]
+    },
+    {
+      "theme": "sky_rooftop",
+      "speaker": "narrator",
+      "text": "400 people stared at fifty flights of stairs, and the music stopped cold.",
+      "camera": "wide_group",
+      "action": "stand_phone",
+      "player_x": 0.0,
+      "player_z": 1.0,
+      "face": "neutral",
+      "music_cut": true,
+      "music_cut_floor": 0.0,
+      "actors": {
+        "worker1": { "x": -3.2, "z": -0.5, "action": "stand_phone", "face": "shocked", "yaw": 0.25 },
+        "worker2": { "x": 3.4, "z": -0.5, "action": "stand_phone", "face": "shocked", "yaw": -0.25 },
+        "boss": { "x": 0.0, "z": -3.5, "action": "stand_phone", "face": "scared", "yaw": 0.0 }
+      },
+      "sfx_on_word": [
+        { "word": "stopped", "kind": "record_scratch", "offset": -0.06, "volume": 0.74 },
+        { "word": "cold", "kind": "crowd_gasp", "volume": 0.55 }
+      ]
+    },
+    {
+      "theme": "sky_rooftop",
+      "speaker": "narrator",
+      "text": "They all turned around and waited for me to tie my headband.",
+      "camera": "hero_closeup",
+      "action": "tie_headband",
+      "player_x": 0.0,
+      "player_z": 1.0,
+      "face": "smug",
+      "music_cut": true,
+      "music_cut_floor": 0.0,
+      "pause_after": 0.14
+    },
+    {
+      "theme": "sky_rooftop",
+      "speaker": "narrator",
+      "text": "So I gave them what they wanted.",
+      "camera": "dramatic_zoom",
+      "action": "stair_huss",
+      "player_x": 0.0,
+      "player_z": 1.0,
+      "face": "happy_arcs",
+      "music_cut": true,
+      "music_cut_floor": 0.0,
+      "pause_after": 0.10
+    },
+    {
+      "theme": "sky_stairwell",
+      "speaker": "chant",
+      "text": "HUSS HUSS HUSS! HUSS HUSS HUSS!",
+      "chant_burst": { "word": "huss", "groups": 2, "per_group": 3, "step_s": 0.20, "group_gap_s": 0.37, "rate": "+34%", "pitch": "+12Hz" },
+      "camera": "stair_race",
+      "action": "stair_huss",
+      "player_x": 1.8,
+      "player_y": 2.4,
+      "player_z": 0.8,
+      "face": "happy_arcs",
+      "flash": true,
+      "flash_color": "#facc15",
+      "shake": 0.24,
+      "music_cut": false,
+      "actors": {
+        "worker1": { "x": -0.4, "y": 1.1, "z": 3.5, "action": "stair_huss", "face": "happy_arcs", "yaw": 0.0 },
+        "worker2": { "x": 3.8, "y": 1.1, "z": 3.5, "action": "stair_huss", "face": "happy_arcs", "yaw": 0.0 },
+        "boss": { "x": 1.8, "y": -0.2, "z": 5.6, "action": "stair_huss", "face": "happy_arcs", "yaw": 0.0 }
+      },
+      "sfx_on_word": [
+        { "word": "huss", "kind": "stair_step", "all": true, "volume": 0.56 }
+      ],
+      "sfx_list": [
+        { "kind": "bass_drop", "offset": 0.0, "volume": 0.72 },
+        { "kind": "crowd_cheer", "offset": 0.12, "volume": 0.62 }
+      ]
+    }
+  ],
+  "post_caption": "In this town nobody takes the stairs... EXCEPT ME. HUSS! HUSS! HUSS! Would you take the elevator or sprint all 50 floors? #huss #roblox #robloxstory #robloxanimation #reels",
+  "hashtags": ["#huss", "#roblox", "#robloxstory", "#robloxanimation", "#reels"]
+}

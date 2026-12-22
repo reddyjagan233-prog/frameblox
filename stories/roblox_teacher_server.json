@@ -1,0 +1,215 @@
+{
+  "title": "I Joined My Math Teacher's Roblox Server",
+  "hook": "MY STRICT TEACHER PLAYS ROBLOX?!",
+  "hook_duration": 2.3,
+  "theme": "brookhaven_day",
+  "mood": "upbeat",
+  "music_volume": 0.14,
+  "highlight_color": "#FFE600",
+  "text_color": "#FFFFFF",
+  "caption_words": 3,
+  "font_size": 84,
+  "show_chat": true,
+  "show_nametags": true,
+  "show_speaker_label": true,
+  "auto_sfx": true,
+  "auto_cuts": false,
+  "trim_silence": false,
+  "anim_speed": 1.05,
+  "pause_s": 0.16,
+  "tts_engine": "edge-tts",
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "en-US-AndrewNeural",
+      "rate": "+6%",
+      "pitch": "+0Hz",
+      "color": "#FFE600"
+    },
+    "friend": {
+      "name": "Maya_Blox",
+      "voice": "en-US-AvaNeural",
+      "rate": "+8%",
+      "pitch": "+1Hz",
+      "color": "#FF6FD8"
+    },
+    "teacher": {
+      "name": "Mr_Carter",
+      "voice": "en-US-GuyNeural",
+      "rate": "+4%",
+      "pitch": "-3Hz",
+      "color": "#4AD8FF"
+    }
+  },
+  "player": {
+    "id": "player",
+    "name": "NoobKing99",
+    "skin": "#f6c945",
+    "shirt": "#1f88ff",
+    "pants": "#2f3548",
+    "cap": "#ff3b5c"
+  },
+  "friends": [
+    {
+      "id": "friend",
+      "name": "Maya_Blox",
+      "skin": "#f5cfa0",
+      "shirt": "#22c55e",
+      "pants": "#2f3352",
+      "hair": "#47251b",
+      "scale": 0.96
+    },
+    {
+      "id": "teacher",
+      "name": "MrCarter_Math",
+      "skin": "#f2cba5",
+      "shirt": "#ff70d6",
+      "pants": "#1e293b",
+      "hair": "#3b2820",
+      "scale": 1.08
+    }
+  ],
+  "segments": [
+    {
+      "speaker": "narrator",
+      "theme": "brookhaven_day",
+      "text": "Hold up—I accidentally joined my strictest math teacher's Roblox server, and he was wearing a bright pink hoodie.",
+      "camera": "wide_group",
+      "action": "look_back",
+      "player_x": 2.1,
+      "player_z": 1.2,
+      "face": "shocked",
+      "actors": {
+        "teacher": { "x": -2.0, "z": 1.0, "action": "wave", "face": "happy", "yaw": 0.2 }
+      },
+      "badge": "NO WAY...",
+      "sfx_list": [
+        { "kind": "ding", "offset": 0.05, "volume": 0.38 },
+        { "kind": "boom", "offset": 2.1, "volume": 0.36 }
+      ]
+    },
+    {
+      "speaker": "friend",
+      "theme": "brookhaven_day",
+      "text": "Bro, wait! Don't type a single word or we're getting extra homework!",
+      "camera": "wide_group",
+      "action": "panic",
+      "player_x": 2.1,
+      "player_z": 1.2,
+      "face": "scared",
+      "actors": {
+        "friend": { "x": -1.9, "z": 1.0, "action": "point", "face": "scared", "yaw": 0.22 }
+      },
+      "bubble": "DON'T TYPE A WORD!",
+      "bubble_actor": "friend",
+      "chat": { "user": "Maya_Blox", "text": "bro leave before he sees u", "color": "#ff6fd8" },
+      "badge": "DANGER ZONE",
+      "sfx_list": [
+        { "kind": "whoosh", "offset": 0.0, "volume": 0.35 }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "theme": "obby_neon",
+      "text": "Too late. I stayed to watch, and Mr. Carter was secretly sweating on an insane neon obby.",
+      "camera": "follow_run",
+      "action": "jump",
+      "face": "smug",
+      "badge": "STAGE 40 OBBY",
+      "sfx_list": [
+        { "kind": "ding", "offset": 0.2, "volume": 0.36 }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "theme": "obby_neon",
+      "text": "Then a message popped up in global chat. He was looking for whoever broke his high score.",
+      "camera": "front_dolly",
+      "action": "wave",
+      "face": "shocked",
+      "chat": { "user": "MrCarter_Math", "text": "Who beat my stage 40 record??", "color": "#4ad8ff" },
+      "badge": "GLOBAL CHAT",
+      "sfx_list": [
+        { "kind": "notification", "offset": 0.15, "volume": 0.45 }
+      ]
+    },
+    {
+      "speaker": "teacher",
+      "theme": "brookhaven_day",
+      "text": "Whoever owns NoobKing ninety-nine... nice jump on stage forty. See you in class tomorrow.",
+      "camera": "wide_group",
+      "action": "panic",
+      "player_x": 2.2,
+      "player_z": 1.2,
+      "face": "scared",
+      "actors": {
+        "teacher": { "x": -2.0, "z": 1.0, "action": "point", "face": "smug", "yaw": 0.22 }
+      },
+      "dialog": {
+        "title": "Private Message",
+        "message": "MrCarter_Math: See you in class tomorrow :)",
+        "button": "I'M COOKED",
+        "danger": false
+      },
+      "badge": "CAUGHT!",
+      "sfx_list": [
+        { "kind": "boom", "offset": 0.05, "volume": 0.50 }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "theme": "school_classroom",
+      "text": "Next morning, he walked straight past everyone to my desk, leaned down, and whispered...",
+      "camera": "wide_group",
+      "action": "look_back",
+      "player_x": 2.0,
+      "player_z": 1.4,
+      "face": "scared",
+      "actors": {
+        "teacher": { "x": -2.0, "z": 1.2, "action": "walk", "face": "smug", "yaw": 0.25 }
+      },
+      "badge": "NEXT MORNING",
+      "sfx_list": [
+        { "kind": "heartbeat", "offset": 0.2, "volume": 0.48 }
+      ]
+    },
+    {
+      "speaker": "teacher",
+      "theme": "school_classroom",
+      "text": "Show me that shortcut after school, and I'll skip Friday's pop quiz.",
+      "camera": "wide_group",
+      "action": "wave",
+      "player_x": 2.0,
+      "player_z": 1.4,
+      "face": "happy",
+      "actors": {
+        "teacher": { "x": -2.0, "z": 1.2, "action": "wave", "face": "smug", "yaw": 0.2 }
+      },
+      "bubble": "skip Friday's quiz?",
+      "bubble_actor": "teacher",
+      "badge": "W TEACHER",
+      "sfx_list": [
+        { "kind": "ding", "offset": 0.1, "volume": 0.42 }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "theme": "brookhaven_day",
+      "text": "Best teacher ever, or total trap? Let me know in the comments!",
+      "camera": "orbit",
+      "action": "wave",
+      "player_x": 1.8,
+      "player_z": 1.2,
+      "face": "happy",
+      "actors": {
+        "friend": { "x": -1.8, "z": 1.0, "action": "wave", "face": "happy", "yaw": 0.25 }
+      },
+      "badge": "COMMENT BELOW",
+      "sfx_list": [
+        { "kind": "ding", "offset": -0.35, "anchor": "end", "volume": 0.40 }
+      ]
+    }
+  ],
+  "post_caption": "Accidentally joined my strict math teacher's Roblox server and caught him in a pink hoodie 😭 Would you trust that deal? Comment below!",
+  "hashtags": ["#roblox", "#robloxstory", "#schoolstory", "#funny", "#relatable", "#reels"]
+}

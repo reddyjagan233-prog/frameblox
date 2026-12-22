@@ -1,0 +1,157 @@
+{
+  "title": "Server 404 — Multi-Scene Roblox Story",
+  "hook": "DON'T FOLLOW HER INTO SERVER 404",
+  "hook_duration": 2.6,
+  "theme": "brookhaven_street",
+  "mood": "scary",
+  "music_volume": 0.25,
+  "highlight_color": "#FFE600",
+  "text_color": "#FFFFFF",
+  "show_chat": true,
+  "show_nametags": true,
+  "show_speaker_label": true,
+  "pause_s": 0.10,
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "en-US-AndrewNeural",
+      "rate": "+14%",
+      "pitch": "+0Hz",
+      "color": "#FFE600"
+    },
+    "friend": {
+      "name": "Maya_Blox",
+      "voice": "en-US-AvaNeural",
+      "rate": "+15%",
+      "pitch": "+3Hz",
+      "color": "#FF6FD8"
+    },
+    "player": {
+      "name": "NoobKing99",
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+14%",
+      "pitch": "+1Hz",
+      "color": "#4AD8FF"
+    },
+    "entity": {
+      "name": "???",
+      "voice": "en-US-BrianNeural",
+      "rate": "-8%",
+      "pitch": "-14Hz",
+      "color": "#FF3B3B"
+    }
+  },
+  "player": {
+    "id": "player",
+    "name": "NoobKing99",
+    "skin": "#f6c945",
+    "shirt": "#1f88ff",
+    "pants": "#22b14c",
+    "cap": "#ff3b5c"
+  },
+  "friends": [
+    {
+      "id": "friend",
+      "name": "Maya_Blox",
+      "skin": "#f5cfa0",
+      "shirt": "#ff5bb2",
+      "pants": "#2f3352",
+      "hair": "#47251b",
+      "scale": 0.96
+    }
+  ],
+  "npc": {
+    "name": "???",
+    "skin": "#09090d",
+    "shirt": "#120c18",
+    "pants": "#08060c",
+    "isShadow": true,
+    "scale": 1.28
+  },
+  "segments": [
+    {
+      "speaker": "narrator",
+      "theme": "brookhaven_street",
+      "text": "At two A M on Brookhaven, Maya dared me to join an empty private school server.",
+      "camera": "wide_group",
+      "action": "walk",
+      "player_x": 1.8,
+      "player_z": 1.0,
+      "face": "neutral",
+      "actors": {
+        "friend": { "x": -1.9, "z": 0.6, "action": "wave", "face": "happy", "yaw": 0.35 }
+      },
+      "chat": { "user": "System", "text": "Maya_Blox invited you to Server #404", "color": "#ffdf6b" },
+      "badge": "2:04 AM • BROOKHAVEN",
+      "sfx": "boom"
+    },
+    {
+      "speaker": "friend",
+      "theme": "school_classroom",
+      "text": "Bro, why does the chalkboard have my server number written on it?",
+      "camera": "wide_group",
+      "action": "look_back",
+      "player_x": 2.0,
+      "player_z": 1.5,
+      "face": "shocked",
+      "actors": {
+        "friend": { "x": -2.0, "z": 1.2, "action": "point", "face": "scared", "yaw": 0.2 }
+      },
+      "bubble": "LOOK AT THE BOARD!!",
+      "bubble_actor": "friend",
+      "chat": { "user": "Maya_Blox", "text": "bro check the board", "color": "#ff6fd8" },
+      "badge": "CLASSROOM 404",
+      "sfx": "glitch"
+    },
+    {
+      "speaker": "entity",
+      "theme": "scary_hallway",
+      "text": "You should not have joined after midnight.",
+      "camera": "reveal_npc",
+      "action": "panic",
+      "player_x": 1.9,
+      "player_z": 2.0,
+      "face": "scared",
+      "flashlight": true,
+      "npc": true,
+      "npc_x": -3.1,
+      "npc_start_z": -16,
+      "npc_end_z": -6.0,
+      "npc_action": "stalk",
+      "bubble": "YOU'RE NOT ALONE.",
+      "bubble_actor": "entity",
+      "chat": { "user": "???", "text": "dont look behind you", "color": "#ff4040" },
+      "flash": true,
+      "flash_color": "#ff2233",
+      "shake": 0.22,
+      "badge": "PLAYERS ONLINE: 2",
+      "sfx": "boom"
+    },
+    {
+      "speaker": "player",
+      "theme": "scary_hallway",
+      "text": "Nope, nope, I am hitting leave game right now!",
+      "camera": "low_angle",
+      "action": "run",
+      "player_x": 0.0,
+      "player_z": 2.0,
+      "face": "scared",
+      "flashlight": true,
+      "npc": true,
+      "npc_start_z": -10,
+      "npc_end_z": -4.0,
+      "npc_action": "stalk",
+      "dialog": {
+        "title": "Disconnected",
+        "message": "Leave disabled by host. (Error Code: 404)",
+        "button": "RUN",
+        "danger": true
+      },
+      "shake": 0.28,
+      "badge": "LEAVE DISABLED",
+      "sfx": "whoosh"
+    }
+  ],
+  "post_caption": "Never accept 2 AM private server invites on Brookhaven... Part 2 coming soon! Follow so you don't miss it!",
+  "hashtags": ["#roblox", "#robloxstory", "#brookhaven", "#robloxhorror", "#storytime", "#reels"]
+}

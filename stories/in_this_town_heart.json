@@ -1,0 +1,201 @@
+{
+  "title": "In This Town Every Laugh Spawns a Heart",
+  "theme": "huss_town",
+  "prop_type": "heart",
+  "mood": "upbeat",
+  "music_volume": 0.14,
+  "voice": "en-US-AndrewNeural",
+  "rate": "+12%",
+  "pitch": "+0Hz",
+  "pause_s": 0.04,
+  "trim_silence": true,
+  "caption_style": "clean_word",
+  "font_name": "Arial",
+  "font_size": 92,
+  "margin_v": 690,
+  "text_color": "#FFFFFF",
+  "outline_color": "#000000",
+  "show_chat": false,
+  "show_nametags": false,
+  "show_progress": false,
+  "show_vignette": false,
+  "show_speaker_label": false,
+  "auto_cuts": false,
+  "auto_sfx": true,
+  "anim_speed": 1.15,
+  "player": {
+    "id": "player",
+    "name": "Hero",
+    "skin": "#f2cba5",
+    "shirt": "#ec4899",
+    "pants": "#be185d",
+    "hair": "#3f2419",
+    "cap": null,
+    "headband": "#f43f5e",
+    "face": "happy_arcs",
+    "scale": 1.0
+  },
+  "friends": [
+    {
+      "id": "grandma",
+      "name": "Grandma",
+      "skin": "#f5d3b3",
+      "shirt": "#38bdf8",
+      "pants": "#64748b",
+      "hair": "#e2e8f0",
+      "bun": true,
+      "face": "happy_arcs",
+      "scale": 0.96
+    },
+    {
+      "id": "neighbor",
+      "name": "Neighbor",
+      "skin": "#ecc39b",
+      "shirt": "#6366f1",
+      "pants": "#1e293b",
+      "hair": "#3f2e22",
+      "cap": "#fb7185",
+      "face": "angry_brows",
+      "scale": 1.0
+    }
+  ],
+  "segments": [
+    {
+      "theme": "huss_town",
+      "text": "In this town, every laugh spawns a giant pink heart.",
+      "camera": "aerial_town",
+      "action": "jump_joy",
+      "player_x": 0.0,
+      "player_z": 0.0,
+      "face": "happy_arcs",
+      "actors": {
+        "grandma": { "x": -3.2, "z": -1.5, "action": "jump_joy", "face": "happy_arcs", "yaw": 0.2 },
+        "neighbor": { "x": 3.4, "z": -2.0, "action": "wave", "face": "happy_arcs", "yaw": -0.2 }
+      },
+      "sfx_list": [
+        { "kind": "ding", "offset": 0.95, "volume": 0.48 }
+      ]
+    },
+    {
+      "theme": "huss_town",
+      "text": "So telling one joke fills a whole park.",
+      "camera": "wide_group",
+      "action": "wave",
+      "player_x": 1.8,
+      "player_z": 1.5,
+      "face": "happy_arcs",
+      "actors": {
+        "neighbor": { "x": -2.2, "z": 1.0, "action": "jump_joy", "face": "happy_arcs", "yaw": 0.2 }
+      },
+      "sfx_list": [
+        { "kind": "boing", "offset": 0.25, "volume": 0.42 }
+      ]
+    },
+    {
+      "theme": "huss_town",
+      "text": "My grandma cracked up at my haircut.",
+      "camera": "side_hug",
+      "action": "hug_left",
+      "player_x": 1.0,
+      "player_z": 1.0,
+      "face": "shocked",
+      "actors": {
+        "grandma": { "x": -1.0, "z": 1.0, "action": "hug_right", "face": "happy_arcs" }
+      },
+      "sfx_list": [
+        { "kind": "ding", "offset": 0.25, "volume": 0.48 }
+      ]
+    },
+    {
+      "theme": "huss_bedroom",
+      "text": "At seven, I accidentally watched a funny cat video.",
+      "camera": "bedroom_wide",
+      "action": "jump_joy",
+      "player_x": -1.2,
+      "player_z": 0.0,
+      "face": "happy_arcs",
+      "shake": 0.16,
+      "sfx_list": [
+        { "kind": "boom", "offset": 0.9, "volume": 0.56 },
+        { "kind": "cash_rain", "offset": 0.92, "volume": 0.48 }
+      ]
+    },
+    {
+      "theme": "huss_bedroom",
+      "text": "My room turned completely pink.",
+      "camera": "overhead_floor",
+      "action": "flail_floor",
+      "player_x": 0.0,
+      "player_z": 0.5,
+      "face": "shocked",
+      "sfx_list": [
+        { "kind": "boing", "offset": 0.2, "volume": 0.44 }
+      ]
+    },
+    {
+      "theme": "huss_street_rain",
+      "text": "Hearts poured out into the street.",
+      "camera": "low_street_bank",
+      "action": "panic",
+      "player_x": -2.6,
+      "player_z": 4.0,
+      "face": "shocked",
+      "actors": {
+        "neighbor": { "x": 2.8, "z": -6.0, "action": "angry_wave", "face": "angry_brows", "yaw": 0.0 }
+      },
+      "sfx_list": [
+        { "kind": "cash_rain", "offset": 0.0, "volume": 0.54 }
+      ]
+    },
+    {
+      "theme": "huss_flooded",
+      "text": "Now everyone is stuck on a pink ocean.",
+      "camera": "rooftop_wide",
+      "action": "angry_wave",
+      "player_x": 0.0,
+      "player_y": 7.1,
+      "player_z": 2.0,
+      "face": "shocked",
+      "actors": {
+        "neighbor": { "x": -10.5, "y": 7.1, "z": -2.0, "action": "angry_wave", "face": "angry_brows", "yaw": 0.35 },
+        "grandma": { "x": 9.8, "y": 7.1, "z": -3.0, "action": "jump_joy", "face": "happy_arcs", "yaw": -0.35 }
+      },
+      "sfx_list": [
+        { "kind": "cash_rain", "offset": 0.0, "volume": 0.42 }
+      ]
+    },
+    {
+      "theme": "huss_flooded",
+      "text": "My neighbor refused to laugh ever again.",
+      "camera": "rooftop_closeup",
+      "action": "angry_wave",
+      "player_x": 0.0,
+      "player_y": 7.1,
+      "player_z": 2.0,
+      "face": "angry_brows",
+      "shake": 0.14,
+      "sfx_list": [
+        { "kind": "boom", "offset": 0.1, "volume": 0.44 }
+      ]
+    },
+    {
+      "theme": "huss_flooded",
+      "text": "Wait, his grumpy face just made me laugh again.",
+      "camera": "rooftop_wide",
+      "action": "jump_joy",
+      "player_x": 0.0,
+      "player_y": 7.1,
+      "player_z": 2.0,
+      "face": "happy_arcs",
+      "actors": {
+        "neighbor": { "x": -10.5, "y": 7.1, "z": -2.0, "action": "angry_wave", "face": "angry_brows", "yaw": 0.35 }
+      },
+      "sfx_list": [
+        { "kind": "ding", "offset": 0.8, "volume": 0.50 },
+        { "kind": "boom", "offset": -0.35, "anchor": "end", "volume": 0.58 }
+      ]
+    }
+  ],
+  "post_caption": "In this town every laugh spawns a giant pink heart 💕 Tag the friend who would flood the whole city first! #inthistown #roblox #robloxstory #robloxanimation #reels",
+  "hashtags": ["#inthistown", "#roblox", "#robloxstory", "#robloxanimation", "#reels"]
+}

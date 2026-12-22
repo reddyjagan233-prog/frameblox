@@ -1,0 +1,293 @@
+{
+  "title": "Don't Accept 2 AM Party Invites",
+  "hook": "SHE INVITED ME WHILE ASLEEP",
+  "hook_duration": 2.9,
+  "theme": "brookhaven_street",
+  "mood": "tension_arc",
+  "music_volume": 0.25,
+  "highlight_color": "#FFE600",
+  "text_color": "#FFFFFF",
+  "show_chat": true,
+  "show_nametags": true,
+  "show_speaker_label": true,
+  "auto_sfx": true,
+  "pause_s": 0.14,
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "en-US-AndrewNeural",
+      "rate": "+12%",
+      "pitch": "+0Hz",
+      "color": "#FFE600"
+    },
+    "friend": {
+      "name": "Maya_Blox",
+      "voice": "en-US-AvaNeural",
+      "rate": "+12%",
+      "pitch": "+2Hz",
+      "color": "#FF6FD8"
+    },
+    "player": {
+      "name": "NoobKing99",
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+14%",
+      "pitch": "+1Hz",
+      "color": "#4AD8FF"
+    },
+    "entity": {
+      "name": "???",
+      "voice": "en-US-BrianNeural",
+      "rate": "-10%",
+      "pitch": "-14Hz",
+      "color": "#FF3B3B"
+    }
+  },
+  "player": {
+    "id": "player",
+    "name": "NoobKing99",
+    "skin": "#f6c945",
+    "shirt": "#1f88ff",
+    "pants": "#22b14c",
+    "cap": "#ff3b5c"
+  },
+  "friends": [
+    {
+      "id": "friend",
+      "name": "Maya_Blox",
+      "skin": "#f5cfa0",
+      "shirt": "#ff5bb2",
+      "pants": "#2f3352",
+      "hair": "#47251b",
+      "scale": 0.96
+    }
+  ],
+  "npc": {
+    "name": "???",
+    "skin": "#09090d",
+    "shirt": "#120c18",
+    "pants": "#08060c",
+    "isShadow": true,
+    "scale": 1.32
+  },
+  "segments": [
+    {
+      "speaker": "narrator",
+      "theme": "brookhaven_street",
+      "text": "My best friend Maya sent me a Roblox party invite at two A M. The problem? She was fast asleep on my couch.",
+      "camera": "dramatic_zoom",
+      "action": "look_back",
+      "player_x": 0.0,
+      "player_z": 1.0,
+      "face": "shocked",
+      "badge": "2:07 AM • PRIVATE SERVER",
+      "sfx_list": [
+        { "kind": "boom", "offset": 0.0, "volume": 0.72 },
+        { "kind": "thunder", "offset": 0.4, "volume": 0.34 }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "theme": "brookhaven_street",
+      "text": "I figured someone hacked her account, so I joined her empty Brookhaven server to see who was on it.",
+      "camera": "wide_group",
+      "action": "walk",
+      "player_x": 1.9,
+      "player_z": 1.0,
+      "face": "neutral",
+      "actors": {
+        "friend": { "x": -2.0, "z": 0.8, "action": "wave", "face": "happy", "yaw": 0.25 }
+      },
+      "chat": { "user": "System", "text": "Joined Maya_Blox's Server #404", "color": "#ffdf6b" },
+      "badge": "PLAYERS ONLINE: 2",
+      "sfx_list": [
+        { "kind": "clock_tick", "offset": 0.2, "volume": 0.32 }
+      ]
+    },
+    {
+      "speaker": "friend",
+      "theme": "brookhaven_street",
+      "text": "Hey! You joined so fast. Why are you still awake?",
+      "camera": "wide_group",
+      "action": "walk",
+      "player_x": 1.9,
+      "player_z": 1.0,
+      "face": "neutral",
+      "actors": {
+        "friend": { "x": -2.0, "z": 0.8, "action": "wave", "face": "smug", "yaw": 0.2 }
+      },
+      "bubble": "why are you still awake?",
+      "bubble_actor": "friend",
+      "chat": { "user": "Maya_Blox", "text": "why are u still awake?", "color": "#ff6fd8" },
+      "badge": "PLAYERS ONLINE: 2",
+      "sfx_list": [
+        { "kind": "ding", "offset": 0.1, "volume": 0.38 }
+      ]
+    },
+    {
+      "speaker": "player",
+      "theme": "brookhaven_street",
+      "text": "Wait a second. If that's really you, what did we eat for dinner tonight?",
+      "camera": "orbit",
+      "action": "point",
+      "player_x": 1.8,
+      "player_z": 1.0,
+      "face": "angry",
+      "actors": {
+        "friend": { "x": -2.1, "z": 0.8, "action": "look_back", "face": "neutral", "yaw": 0.0 }
+      },
+      "bubble": "answer the question.",
+      "bubble_actor": "player",
+      "badge": "NO RESPONSE...",
+      "sfx_list": [
+        { "kind": "glitch", "offset": -0.05, "anchor": "end", "volume": 0.55 }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "theme": "school_classroom",
+      "text": "She didn't answer. My screen froze, and when it loaded back, I was locked inside an empty dark classroom.",
+      "camera": "wide_group",
+      "action": "look_back",
+      "player_x": 1.8,
+      "player_z": 1.5,
+      "face": "shocked",
+      "actors": {
+        "friend": { "x": -2.0, "z": 1.2, "action": "panic", "face": "scared", "yaw": 0.2 }
+      },
+      "chat": { "user": "System", "text": "Map changed to: CLASSROOM_404", "color": "#ffdf6b" },
+      "badge": "CLASSROOM 404",
+      "flash": true,
+      "flash_color": "#ffffff",
+      "sfx_list": [
+        { "kind": "door_slam", "offset": 0.05, "volume": 0.68 },
+        { "kind": "riser", "offset": 1.8, "volume": 0.42 }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "theme": "school_classroom",
+      "text": "Then the classroom door creaked open by itself, and every locker outside started slamming shut down the hall.",
+      "camera": "dramatic_zoom",
+      "action": "panic",
+      "player_x": 0.0,
+      "player_z": 1.5,
+      "face": "scared",
+      "badge": "HALLWAY AUDIO ACTIVE",
+      "shake": 0.14,
+      "sfx_list": [
+        { "kind": "door_creak", "offset": 0.3, "volume": 0.50 },
+        { "kind": "heartbeat", "offset": 1.8, "volume": 0.62 }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "theme": "scary_hallway",
+      "text": "I clicked my flashlight on and ran for the exit. The server list flashed two players, then jumped to three.",
+      "camera": "low_angle",
+      "action": "run",
+      "player_x": 0.2,
+      "player_z": 2.0,
+      "face": "scared",
+      "flashlight": true,
+      "chat": { "user": "System", "text": "WARNING: Player #3 joined.", "color": "#ff5566" },
+      "badge": "PLAYERS ONLINE: 3",
+      "shake": 0.20,
+      "sfx_list": [
+        { "kind": "footsteps", "offset": 0.2, "volume": 0.58 },
+        { "kind": "riser", "offset": 2.1, "volume": 0.48 }
+      ]
+    },
+    {
+      "speaker": "entity",
+      "theme": "scary_hallway",
+      "text": "You should have checked your couch before you joined.",
+      "camera": "wide_group",
+      "action": "panic",
+      "player_x": 2.3,
+      "player_z": 2.0,
+      "face": "scared",
+      "flashlight": true,
+      "npc": true,
+      "npc_x": -4.6,
+      "npc_start_z": -14.0,
+      "npc_end_z": -3.2,
+      "npc_action": "stalk",
+      "bubble": "CHECK YOUR COUCH.",
+      "bubble_actor": "entity",
+      "chat": { "user": "???", "text": "look behind you", "color": "#ff4040" },
+      "flash": true,
+      "flash_color": "#ff1e32",
+      "shake": 0.28,
+      "badge": "ENTITY DETECTED",
+      "sfx_list": [
+        { "kind": "scare_hit", "offset": 0.0, "volume": 0.72 },
+        { "kind": "boom", "offset": 0.08, "volume": 0.65 }
+      ]
+    },
+    {
+      "speaker": "player",
+      "theme": "scary_hallway",
+      "text": "No way, I'm leaving this game right now!",
+      "camera": "low_angle",
+      "action": "run",
+      "player_x": 0.0,
+      "player_z": 2.0,
+      "face": "scared",
+      "flashlight": true,
+      "npc": true,
+      "npc_x": -3.0,
+      "npc_start_z": -9.0,
+      "npc_end_z": -4.0,
+      "npc_action": "stalk",
+      "dialog": {
+        "title": "Disconnected",
+        "message": "Leave disabled by host. (Error Code: 404)",
+        "button": "RUN",
+        "danger": true
+      },
+      "shake": 0.30,
+      "badge": "LEAVE DISABLED",
+      "sfx_list": [
+        { "kind": "glitch", "offset": 0.35, "volume": 0.50 }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "theme": "brookhaven_street",
+      "text": "Then my real phone buzzed with a text from Maya. Not inside Roblox... right outside my door.",
+      "camera": "dramatic_zoom",
+      "action": "look_back",
+      "player_x": 0.0,
+      "player_z": 1.0,
+      "face": "scared",
+      "music_cut": true,
+      "badge": "NEW MESSAGE: MAYA",
+      "pause_after": 0.35,
+      "sfx_list": [
+        { "kind": "heartbeat", "offset": 0.2, "volume": 0.68 },
+        { "kind": "notification", "offset": 1.1, "volume": 0.48 }
+      ]
+    },
+    {
+      "speaker": "friend",
+      "theme": "lava_tower",
+      "text": "Bro, why is your Roblox avatar standing outside my window? Comment part two if you heard that knock.",
+      "camera": "low_angle",
+      "action": "panic",
+      "player_x": 0.0,
+      "player_z": 1.0,
+      "face": "scared",
+      "flash": true,
+      "flash_color": "#ff4500",
+      "shake": 0.24,
+      "badge": "COMMENT PART 2",
+      "sfx_list": [
+        { "kind": "door_slam", "offset": 0.05, "volume": 0.72 },
+        { "kind": "scare_hit", "offset": 0.15, "volume": 0.55 },
+        { "kind": "boom", "offset": -0.5, "anchor": "end", "volume": 0.68 }
+      ]
+    }
+  ],
+  "post_caption": "Never accept 2 AM party invites from someone sleeping right next to you... Would you check the couch? Comment PART 2 for the ending!",
+  "hashtags": ["#roblox", "#robloxstory", "#robloxhorror", "#brookhaven", "#3am", "#storytime", "#reels"]
+}

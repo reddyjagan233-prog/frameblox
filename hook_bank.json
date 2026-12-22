@@ -1,0 +1,56 @@
+{
+  "description": "Reusable viral short-form retention phrase bank for Instagram Reels / Shorts Roblox stories",
+  "repeat_scroll_stoppers": [
+    "Hush, hush, hush! Listen!",
+    "Wait, wait, wait—STOP!",
+    "No, no, no, no—don't do it!",
+    "Shhh... did you hear that?",
+    "Hold up, hold up, hold up!",
+    "Bro, bro, bro—look right there!",
+    "Stop, stop, stop! Don't scroll!"
+  ],
+  "pattern_interrupt_words": [
+    "STOP",
+    "DON'T",
+    "NEVER",
+    "WAIT",
+    "SHHH",
+    "HUSH",
+    "SECRET",
+    "NOBODY",
+    "ACTUALLY",
+    "EXPOSED",
+    "ILLEGAL",
+    "BANNED",
+    "WRONG",
+    "MISTAKE",
+    "DANGEROUS",
+    "LIE",
+    "HEAR ME OUT",
+    "LEAVE IMMEDIATELY"
+  ],
+  "mid_story_rehooks": [
+    "And that's when my heart dropped.",
+    "Wait—it gets WAY worse.",
+    "Watch closely right behind him.",
+    "Pause. Did you see that?",
+    "Nobody believes what happened next.",
+    "Here's the part they deleted.",
+    "I froze. Dead silent."
+  ],
+  "twist_triggers": [
+    "Plot twist:",
+    "Except there was one problem.",
+    "Or so I thought.",
+    "Here's the sick part:",
+    "I wasn't even alone.",
+    "He wasn't playing on a PC."
+  ],
+  "loop_and_comment_triggers": [
+    "Did you spot it? Rewatch and check!",
+    "Comment PART 2 if you heard that knock.",
+    "Drop a skull if you'd unplug your PC.",
+    "Leave immediately if you see this username.",
+    "And that's the exact reason why..."
+  ]
+}

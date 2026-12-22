@@ -1,0 +1,225 @@
+{
+  "title": "Hush Hush — Don't Look Behind Him",
+  "hook": "HUSH! DID YOU HEAR THAT?",
+  "hook_duration": 1.8,
+  "theme": "scary_hallway",
+  "mood": "tension_arc",
+  "music_volume": 0.27,
+  "highlight_color": "#FFE600",
+  "text_color": "#FFFFFF",
+  "caption_words": 2,
+  "font_size": 102,
+  "show_chat": true,
+  "show_nametags": true,
+  "show_speaker_label": true,
+  "auto_sfx": true,
+  "auto_cuts": true,
+  "anim_speed": 1.5,
+  "pause_s": 0.03,
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "en-US-AndrewNeural",
+      "rate": "+24%",
+      "pitch": "+1Hz",
+      "color": "#FFE600"
+    },
+    "whisper": {
+      "name": "Narrator",
+      "voice": "en-US-AndrewNeural",
+      "rate": "+4%",
+      "pitch": "-5Hz",
+      "color": "#FF6FD8"
+    },
+    "friend": {
+      "name": "Maya_Blox",
+      "voice": "en-US-AvaNeural",
+      "rate": "+26%",
+      "pitch": "+4Hz",
+      "color": "#4AD8FF"
+    },
+    "entity": {
+      "name": "???",
+      "voice": "en-US-BrianNeural",
+      "rate": "-6%",
+      "pitch": "-16Hz",
+      "color": "#FF2E3B"
+    }
+  },
+  "player": {
+    "id": "player",
+    "name": "NoobKing99",
+    "skin": "#f6c945",
+    "shirt": "#1f88ff",
+    "pants": "#22b14c",
+    "cap": "#ff3b5c"
+  },
+  "friends": [
+    {
+      "id": "friend",
+      "name": "Maya_Blox",
+      "skin": "#f5cfa0",
+      "shirt": "#ff5bb2",
+      "pants": "#2f3352",
+      "hair": "#47251b",
+      "scale": 0.96
+    }
+  ],
+  "npc": {
+    "name": "???",
+    "skin": "#09090d",
+    "shirt": "#120c18",
+    "pants": "#08060c",
+    "isShadow": true,
+    "scale": 1.32
+  },
+  "segments": [
+    {
+      "speaker": "whisper",
+      "theme": "scary_hallway",
+      "text": "Hush, hush, hush! Stop scrolling!",
+      "camera": "dramatic_zoom",
+      "action": "look_back",
+      "face": "shocked",
+      "flashlight": true,
+      "flash": true,
+      "flash_color": "#ffffff",
+      "shake": 0.16,
+      "music_cut": true,
+      "badge": "SHHH... LISTEN",
+      "sfx_list": [
+        { "kind": "boom", "offset": 0.0, "volume": 0.78 },
+        { "kind": "heartbeat", "offset": 0.25, "volume": 0.65 }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "theme": "brookhaven_street",
+      "text": "Wait, wait, wait—never join a default Noob skin at three A M.",
+      "camera": "orbit",
+      "action": "run",
+      "face": "scared",
+      "badge": "NEVER DO THIS",
+      "sfx_list": [
+        { "kind": "glitch", "offset": 0.05, "volume": 0.55 }
+      ]
+    },
+    {
+      "speaker": "friend",
+      "theme": "school_classroom",
+      "text": "Bro, bro, bro! Look behind you right now!",
+      "camera": "wide_group",
+      "action": "panic",
+      "player_x": 2.0,
+      "player_z": 1.5,
+      "face": "scared",
+      "actors": {
+        "friend": { "x": -1.9, "z": 1.2, "action": "point", "face": "scared", "yaw": 0.2 }
+      },
+      "bubble": "LOOK BEHIND YOU!!",
+      "bubble_actor": "friend",
+      "chat": { "user": "Maya_Blox", "text": "BRO LOOK BACK!!", "color": "#4ad8ff" },
+      "shake": 0.22,
+      "badge": "WAIT WAIT WAIT",
+      "sfx_list": [
+        { "kind": "door_slam", "offset": 0.0, "volume": 0.70 }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "theme": "scary_hallway",
+      "text": "Hold up. That's when my heart dropped. Plot twist: I was playing alone.",
+      "camera": "wide_group",
+      "action": "panic",
+      "player_x": 2.3,
+      "player_z": 2.0,
+      "face": "scared",
+      "flashlight": true,
+      "npc": true,
+      "npc_x": -4.6,
+      "npc_start_z": -11.0,
+      "npc_end_z": -3.0,
+      "npc_action": "stalk",
+      "flash": true,
+      "flash_color": "#ff2233",
+      "shake": 0.28,
+      "badge": "PLOT TWIST",
+      "sfx_list": [
+        { "kind": "scare_hit", "offset": 0.05, "volume": 0.72 },
+        { "kind": "riser", "offset": 0.2, "volume": 0.50 }
+      ]
+    },
+    {
+      "speaker": "entity",
+      "theme": "scary_hallway",
+      "text": "Shhh... don't blink.",
+      "camera": "low_angle",
+      "action": "panic",
+      "player_x": 2.2,
+      "player_z": 2.0,
+      "face": "scared",
+      "flashlight": true,
+      "npc": true,
+      "npc_x": -4.4,
+      "npc_start_z": -5.0,
+      "npc_end_z": -2.4,
+      "npc_action": "stalk",
+      "bubble": "DON'T BLINK.",
+      "bubble_actor": "entity",
+      "chat": { "user": "???", "text": "shhh dont blink", "color": "#ff2e3b" },
+      "music_cut": true,
+      "shake": 0.32,
+      "badge": "DON'T BLINK",
+      "sfx_list": [
+        { "kind": "heartbeat", "offset": 0.0, "volume": 0.80 }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "theme": "scary_hallway",
+      "text": "No, no, no! Leave immediately!",
+      "camera": "low_angle",
+      "action": "run",
+      "face": "scared",
+      "dialog": {
+        "title": "Error 267",
+        "message": "LEAVE DISABLED. TOO LATE.",
+        "button": "RUN",
+        "danger": true
+      },
+      "shake": 0.34,
+      "badge": "ERROR 267",
+      "sfx_list": [
+        { "kind": "glitch", "offset": 0.2, "volume": 0.60 },
+        { "kind": "footsteps", "offset": 0.1, "volume": 0.58 }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "theme": "lava_tower",
+      "text": "Wait—did you spot it in the background? Rewatch and drop a skull if you did! That's why I said...",
+      "camera": "low_angle",
+      "action": "panic",
+      "player_x": 1.6,
+      "player_z": 1.5,
+      "face": "scared",
+      "npc": true,
+      "npc_x": -3.2,
+      "npc_start_z": -5.0,
+      "npc_end_z": -2.0,
+      "npc_action": "stalk",
+      "bubble": "REWATCH!",
+      "bubble_actor": "entity",
+      "flash": true,
+      "flash_color": "#ff3300",
+      "shake": 0.26,
+      "badge": "DID YOU SPOT IT?",
+      "sfx_list": [
+        { "kind": "scare_hit", "offset": 0.0, "volume": 0.68 },
+        { "kind": "boom", "offset": -0.4, "anchor": "end", "volume": 0.72 }
+      ]
+    }
+  ],
+  "post_caption": "HUSH HUSH HUSH! Did you spot it before the end? Drop a 💀 if you caught it! Follow for Part 2!",
+  "hashtags": ["#roblox", "#robloxhorror", "#robloxstory", "#plottwist", "#reels", "#viral"]
+}

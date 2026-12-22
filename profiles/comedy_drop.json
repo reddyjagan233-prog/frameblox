@@ -1,0 +1,45 @@
+{
+  "name": "comedy_drop",
+  "reference": "DgTQdoMg9Us",
+  "description": "Funny town-rule / running-gag Reel with signature chant, dead-stop silence, Phonk beat drop, viral town montage, and record-stop callback.",
+  "target_duration_s": [50, 65],
+  "target_shot_s": 1.85,
+  "mood": "phonk_drop",
+  "music_volume": 0.28,
+  "rate": "+11%",
+  "pitch": "+0Hz",
+  "pause_s": 0.05,
+  "trim_silence": true,
+  "caption_style": "clean_word",
+  "font_name": "Arial",
+  "font_size": 94,
+  "margin_v": 690,
+  "text_color": "#FFFFFF",
+  "outline_color": "#000000",
+  "highlight_color": "#FFE600",
+  "show_chat": false,
+  "show_nametags": false,
+  "show_progress": false,
+  "show_vignette": false,
+  "show_speaker_label": false,
+  "auto_cuts": false,
+  "auto_sfx": true,
+  "anim_speed": 1.15,
+  "speakers": {
+    "narrator": {
+      "preset": "narrator_hype",
+      "name": "Narrator",
+      "color": "#FFFFFF"
+    },
+    "rival": {
+      "preset": "rival_smug",
+      "name": "Boss",
+      "color": "#FF6B6B"
+    },
+    "chant": {
+      "preset": "chant_drop",
+      "name": "Chant",
+      "color": "#FFE600"
+    }
+  }
+}

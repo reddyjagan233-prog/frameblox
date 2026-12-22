@@ -1,0 +1,216 @@
+{
+  "title": "I Let My Little Brother Play Roblox for 5 Minutes",
+  "hook": "BIG MISTAKE: FIVE MINUTES ALONE",
+  "hook_duration": 2.1,
+  "theme": "brookhaven_day",
+  "mood": "upbeat",
+  "music_volume": 0.14,
+  "highlight_color": "#FFE600",
+  "text_color": "#FFFFFF",
+  "caption_words": 4,
+  "font_size": 76,
+  "show_chat": true,
+  "show_nametags": true,
+  "show_speaker_label": true,
+  "auto_sfx": true,
+  "auto_cuts": false,
+  "trim_silence": false,
+  "anim_speed": 0.85,
+  "pause_s": 0.30,
+  "tts_engine": "edge-tts",
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "en-US-AndrewNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "color": "#FFE600"
+    },
+    "brother": {
+      "name": "LilBro_Max",
+      "voice": "en-US-BrianNeural",
+      "rate": "+2%",
+      "pitch": "+2Hz",
+      "color": "#4AD8FF"
+    },
+    "mom": {
+      "name": "Mom_IRL",
+      "voice": "en-US-EmmaMultilingualNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "color": "#FF6FD8"
+    }
+  },
+  "player": {
+    "id": "player",
+    "name": "Me",
+    "skin": "#f6c945",
+    "shirt": "#1f88ff",
+    "pants": "#2f3548",
+    "cap": "#ff3b5c"
+  },
+  "friends": [
+    {
+      "id": "brother",
+      "name": "LilBro_Max",
+      "skin": "#f5cfa0",
+      "shirt": "#22c55e",
+      "pants": "#2563eb",
+      "hair": "#47251b",
+      "scale": 0.84
+    },
+    {
+      "id": "mom",
+      "name": "Mom",
+      "skin": "#f5cfa0",
+      "shirt": "#ff5bb2",
+      "pants": "#3b3f5c",
+      "hair": "#5c301c",
+      "scale": 1.0
+    }
+  ],
+  "segments": [
+    {
+      "speaker": "narrator",
+      "theme": "brookhaven_day",
+      "text": "I let my little brother play Roblox for five minutes. Honestly? Biggest mistake of my week.",
+      "camera": "wide_group",
+      "action": "walk",
+      "player_x": 1.9,
+      "player_z": 1.2,
+      "face": "neutral",
+      "actors": {
+        "brother": { "x": -1.8, "z": 1.0, "action": "wave", "face": "smug", "yaw": 0.25 }
+      },
+      "badge": "5 MINUTES ALONE",
+      "sfx_list": [
+        { "kind": "ding", "offset": 0.05, "volume": 0.36 }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "theme": "brookhaven_day",
+      "text": "I walked back from the kitchen, and he was smiling way too hard.",
+      "camera": "orbit",
+      "action": "point",
+      "player_x": 1.9,
+      "player_z": 1.2,
+      "face": "shocked",
+      "actors": {
+        "brother": { "x": -1.8, "z": 1.0, "action": "jump", "face": "smug", "yaw": 0.2 }
+      },
+      "chat": { "user": "System", "text": "Gift sent! (-2,000 Robux)", "color": "#ffe666" },
+      "badge": "SUSPICIOUS SMILE",
+      "sfx_list": [
+        { "kind": "whoosh", "offset": 0.0, "volume": 0.35 }
+      ]
+    },
+    {
+      "speaker": "brother",
+      "theme": "brookhaven_day",
+      "text": "Wait, wait, wait—before you get mad, don't check your Robux balance.",
+      "camera": "wide_group",
+      "action": "look_back",
+      "player_x": 2.0,
+      "player_z": 1.2,
+      "face": "shocked",
+      "actors": {
+        "brother": { "x": -1.7, "z": 1.2, "action": "wave", "face": "happy", "yaw": 0.18 }
+      },
+      "bubble": "don't check your Robux!",
+      "bubble_actor": "brother",
+      "badge": "UH OH...",
+      "sfx_list": [
+        { "kind": "glitch", "offset": 0.1, "volume": 0.38 }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "theme": "obby_neon",
+      "text": "My heart dropped. Two thousand Robux? Completely wiped out.",
+      "camera": "front_dolly",
+      "action": "panic",
+      "face": "shocked",
+      "shake": 0.14,
+      "badge": "BALANCE: 0 R$",
+      "sfx_list": [
+        { "kind": "boom", "offset": 0.0, "volume": 0.52 }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "theme": "brookhaven_day",
+      "text": "I thought he bought some goofy neon wings. Nope. He gifted a giant pink supercar to a total stranger with zero Robux.",
+      "camera": "wide_group",
+      "action": "point",
+      "player_x": 1.9,
+      "player_z": 1.2,
+      "face": "angry",
+      "actors": {
+        "brother": { "x": -1.8, "z": 1.0, "action": "wave", "face": "happy", "yaw": 0.2 }
+      },
+      "chat": { "user": "RandomKid", "text": "OMG THANK YOU SO MUCH!!", "color": "#5ef27e" },
+      "badge": "PINK SUPERCAR",
+      "sfx_list": [
+        { "kind": "ding", "offset": 0.3, "volume": 0.40 }
+      ]
+    },
+    {
+      "speaker": "mom",
+      "theme": "brookhaven_day",
+      "text": "Hold up. Why did I just get a Roblox receipt on my phone?",
+      "camera": "wide_group",
+      "action": "panic",
+      "player_x": 2.4,
+      "player_z": 1.2,
+      "face": "scared",
+      "actors": {
+        "mom": { "x": -2.4, "z": 1.0, "action": "point", "face": "angry", "yaw": 0.25 },
+        "brother": { "x": 0.0, "z": 0.2, "action": "look_back", "face": "scared", "yaw": 0.0 }
+      },
+      "dialog": {
+        "title": "Purchase Complete",
+        "message": "Pink Supercar Gift — 2,000 Robux sent!",
+        "button": "OH NO",
+        "danger": false
+      },
+      "badge": "MOM CHECKED",
+      "sfx_list": [
+        { "kind": "notification", "offset": 0.05, "volume": 0.50 }
+      ]
+    },
+    {
+      "speaker": "brother",
+      "theme": "brookhaven_day",
+      "text": "In my defense, the kid was literally crying happy tears and said thank you like twenty times.",
+      "camera": "wide_group",
+      "action": "look_back",
+      "player_x": 1.9,
+      "player_z": 1.2,
+      "face": "neutral",
+      "actors": {
+        "brother": { "x": -1.8, "z": 1.0, "action": "wave", "face": "happy", "yaw": 0.2 }
+      },
+      "bubble": "he said thank you 20x!",
+      "bubble_actor": "brother",
+      "badge": "WORTH IT?",
+      "sfx_list": [
+        { "kind": "ding", "offset": 0.1, "volume": 0.35 }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "theme": "obby_neon",
+      "text": "Honestly, I couldn't even stay mad. What would you do—forgive him, or ban him from Roblox for a week?",
+      "camera": "orbit",
+      "action": "wave",
+      "face": "happy",
+      "badge": "COMMENT BELOW",
+      "sfx_list": [
+        { "kind": "ding", "offset": -0.35, "anchor": "end", "volume": 0.42 }
+      ]
+    }
+  ],
+  "post_caption": "Let my little brother play Roblox for 5 minutes and he gifted my Robux to a stranger 😭 Would you forgive him or take the iPad? Comment below!",
+  "hashtags": ["#roblox", "#robloxstory", "#littlebrother", "#funny", "#relatable", "#reels"]
+}

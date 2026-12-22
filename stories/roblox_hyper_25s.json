@@ -1,0 +1,265 @@
+{
+  "title": "My Avatar Moved By Itself",
+  "hook": "MY HANDS WERE OFF THE KEYBOARD",
+  "hook_duration": 1.9,
+  "theme": "scary_hallway",
+  "mood": "tension_arc",
+  "music_volume": 0.28,
+  "highlight_color": "#FFE600",
+  "text_color": "#FFFFFF",
+  "caption_words": 2,
+  "font_size": 98,
+  "show_chat": true,
+  "show_nametags": true,
+  "show_speaker_label": true,
+  "auto_sfx": true,
+  "auto_cuts": true,
+  "anim_speed": 1.45,
+  "pause_s": 0.04,
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "en-US-AndrewNeural",
+      "rate": "+24%",
+      "pitch": "+1Hz",
+      "color": "#FFE600"
+    },
+    "friend": {
+      "name": "Maya_Blox",
+      "voice": "en-US-AvaNeural",
+      "rate": "+26%",
+      "pitch": "+4Hz",
+      "color": "#FF6FD8"
+    },
+    "entity": {
+      "name": "???",
+      "voice": "en-US-BrianNeural",
+      "rate": "-4%",
+      "pitch": "-16Hz",
+      "color": "#FF2E3B"
+    }
+  },
+  "player": {
+    "id": "player",
+    "name": "NoobKing99",
+    "skin": "#f6c945",
+    "shirt": "#1f88ff",
+    "pants": "#22b14c",
+    "cap": "#ff3b5c"
+  },
+  "friends": [
+    {
+      "id": "friend",
+      "name": "Maya_Blox",
+      "skin": "#f5cfa0",
+      "shirt": "#ff5bb2",
+      "pants": "#2f3352",
+      "hair": "#47251b",
+      "scale": 0.96
+    }
+  ],
+  "npc": {
+    "name": "???",
+    "skin": "#09090d",
+    "shirt": "#120c18",
+    "pants": "#08060c",
+    "isShadow": true,
+    "scale": 1.32
+  },
+  "segments": [
+    {
+      "speaker": "narrator",
+      "theme": "scary_hallway",
+      "text": "My avatar moved by itself. My hands weren't even touching the keyboard.",
+      "camera": "dramatic_zoom",
+      "action": "walk",
+      "face": "shocked",
+      "flashlight": true,
+      "flash": true,
+      "flash_color": "#ffffff",
+      "shake": 0.16,
+      "badge": "NO HANDS?!",
+      "sfx_list": [
+        { "kind": "boom", "offset": 0.0, "volume": 0.78 },
+        { "kind": "glitch", "offset": 0.35, "volume": 0.50 }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "theme": "brookhaven_street",
+      "text": "I unplugged my mouse. It kept walking.",
+      "camera": "orbit",
+      "action": "run",
+      "face": "scared",
+      "badge": "MOUSE UNPLUGGED",
+      "sfx_list": [
+        { "kind": "door_slam", "offset": 0.05, "volume": 0.65 }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "theme": "scary_hallway",
+      "text": "Straight toward a player with my real name.",
+      "camera": "wide_group",
+      "action": "panic",
+      "player_x": 2.3,
+      "player_z": 2.0,
+      "face": "scared",
+      "flashlight": true,
+      "npc": true,
+      "npc_x": -4.6,
+      "npc_start_z": -12.0,
+      "npc_end_z": -3.2,
+      "npc_action": "stalk",
+      "flash": true,
+      "flash_color": "#ff2030",
+      "shake": 0.24,
+      "badge": "PLAYERS: 2",
+      "sfx_list": [
+        { "kind": "scare_hit", "offset": 0.0, "volume": 0.72 }
+      ]
+    },
+    {
+      "speaker": "entity",
+      "theme": "scary_hallway",
+      "text": "Nice bedroom. Turn around.",
+      "camera": "low_angle",
+      "action": "panic",
+      "player_x": 2.2,
+      "player_z": 2.0,
+      "face": "scared",
+      "flashlight": true,
+      "npc": true,
+      "npc_x": -4.4,
+      "npc_start_z": -6.0,
+      "npc_end_z": -2.6,
+      "npc_action": "stalk",
+      "bubble": "TURN AROUND.",
+      "bubble_actor": "entity",
+      "chat": { "user": "???", "text": "turn around", "color": "#ff3b3b" },
+      "shake": 0.30,
+      "badge": "ENTITY ONLINE",
+      "sfx_list": [
+        { "kind": "heartbeat", "offset": 0.0, "volume": 0.72 }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "theme": "scary_hallway",
+      "text": "I slammed quit. Error four-oh-four.",
+      "camera": "low_angle",
+      "action": "run",
+      "face": "scared",
+      "dialog": {
+        "title": "Disconnected",
+        "message": "Leave disabled. (Error Code: 404)",
+        "button": "RUN",
+        "danger": true
+      },
+      "shake": 0.32,
+      "badge": "QUIT BLOCKED",
+      "sfx_list": [
+        { "kind": "glitch", "offset": 0.25, "volume": 0.55 }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "theme": "school_classroom",
+      "text": "The map flashed straight to my real school.",
+      "camera": "wide_group",
+      "action": "look_back",
+      "player_x": 1.9,
+      "player_z": 1.5,
+      "face": "shocked",
+      "actors": {
+        "friend": { "x": -2.0, "z": 1.2, "action": "panic", "face": "scared", "yaw": 0.2 }
+      },
+      "chat": { "user": "System", "text": "Map: SCHOOL_404", "color": "#ffdf6b" },
+      "flash": true,
+      "flash_color": "#ffffff",
+      "badge": "ROOM 404",
+      "sfx_list": [
+        { "kind": "door_slam", "offset": 0.0, "volume": 0.68 }
+      ]
+    },
+    {
+      "speaker": "friend",
+      "theme": "school_classroom",
+      "text": "STOP! Check your window!",
+      "camera": "dramatic_zoom",
+      "action": "panic",
+      "player_x": 1.9,
+      "player_z": 1.5,
+      "face": "scared",
+      "actors": {
+        "friend": { "x": -1.8, "z": 1.2, "action": "point", "face": "scared", "yaw": 0.2 }
+      },
+      "bubble": "CHECK YOUR WINDOW!",
+      "bubble_actor": "friend",
+      "shake": 0.24,
+      "badge": "VOICE CHAT",
+      "sfx_list": [
+        { "kind": "scare_hit", "offset": 0.05, "volume": 0.58 }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "theme": "scary_hallway",
+      "text": "Three players online. I live alone.",
+      "camera": "low_angle",
+      "action": "run",
+      "face": "scared",
+      "flashlight": true,
+      "chat": { "user": "System", "text": "Player #3 joined.", "color": "#ff4558" },
+      "shake": 0.26,
+      "badge": "PLAYERS: 3",
+      "sfx_list": [
+        { "kind": "footsteps", "offset": 0.0, "volume": 0.62 },
+        { "kind": "riser", "offset": 0.1, "volume": 0.52 }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "theme": "lava_tower",
+      "text": "Then my webcam light snapped green.",
+      "camera": "dramatic_zoom",
+      "action": "look_back",
+      "face": "scared",
+      "music_cut": true,
+      "badge": "CAM: ON",
+      "pause_after": 0.18,
+      "sfx_list": [
+        { "kind": "heartbeat", "offset": 0.0, "volume": 0.78 },
+        { "kind": "notification", "offset": 0.35, "volume": 0.55 }
+      ]
+    },
+    {
+      "speaker": "entity",
+      "theme": "lava_tower",
+      "text": "Found you.",
+      "camera": "low_angle",
+      "action": "panic",
+      "player_x": 1.6,
+      "player_z": 1.5,
+      "face": "scared",
+      "npc": true,
+      "npc_x": -3.2,
+      "npc_start_z": -5.0,
+      "npc_end_z": -1.8,
+      "npc_action": "stalk",
+      "bubble": "FOUND YOU.",
+      "bubble_actor": "entity",
+      "flash": true,
+      "flash_color": "#ff1e32",
+      "shake": 0.38,
+      "badge": "COMMENT PART 2",
+      "sfx_list": [
+        { "kind": "scare_hit", "offset": 0.0, "volume": 0.78 },
+        { "kind": "door_slam", "offset": 0.05, "volume": 0.76 },
+        { "kind": "boom", "offset": 0.12, "volume": 0.72 }
+      ]
+    }
+  ],
+  "post_caption": "My avatar moved with NO hands on the keyboard... Would you unplug your PC? Comment PART 2!",
+  "hashtags": ["#roblox", "#robloxhorror", "#robloxstory", "#scary", "#reels", "#gaming"]
+}

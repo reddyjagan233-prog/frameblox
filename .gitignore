@@ -1,0 +1,35 @@
+# Python / virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Secrets / environment variables
+.env
+.env.*
+*.pem
+*.key
+
+# Rendered videos, temp work dirs & generated captions
+output/
+!output/.gitkeep
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.post.txt
+.work_*/
+
+# Local audio caches & optional downloaded voice models
+*.wav
+*.mp3
+*.ogg
+*.m4a
+!sfx/README.txt
+models/
+
+# OS / editor clutter
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/

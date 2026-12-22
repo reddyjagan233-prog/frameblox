@@ -1,0 +1,75 @@
+{
+  "title": "Never Join Server 404 at 3 AM",
+  "hook": "DON'T JOIN SERVER 404 AT 3 AM",
+  "hook_duration": 2.9,
+  "theme": "scary_hallway",
+  "mood": "scary",
+  "music_volume": 0.28,
+  "voice": "en-US-AndrewNeural",
+  "rate": "+14%",
+  "pitch": "-2Hz",
+  "highlight_color": "#FF4040",
+  "text_color": "#FFFFFF",
+  "pause_s": 0.12,
+  "player": {
+    "skin": "#f6c945",
+    "shirt": "#1f88ff",
+    "pants": "#22b14c",
+    "cap": "#ff3b5c"
+  },
+  "npc": {
+    "skin": "#09090d",
+    "shirt": "#120c18",
+    "pants": "#08060c",
+    "isShadow": true,
+    "scale": 1.28
+  },
+  "segments": [
+    {
+      "text": "I joined an empty Roblox server at three A M, and the chat was already spamming my real username.",
+      "camera": "dramatic_zoom",
+      "action": "walk",
+      "face": "neutral",
+      "badge": "3:17 AM • SERVER #404",
+      "sfx": "boom"
+    },
+    {
+      "text": "I thought it was just a prank, until every ceiling light in the hallway started flickering red.",
+      "camera": "orbit",
+      "action": "look_back",
+      "face": "shocked",
+      "badge": "PLAYERS ONLINE: 1?",
+      "sfx": "glitch"
+    },
+    {
+      "text": "Then my player count jumped from one to two. Something tall spawned right behind me.",
+      "camera": "reveal_npc",
+      "action": "panic",
+      "face": "scared",
+      "npc": true,
+      "npc_start_z": -24,
+      "npc_end_z": -6.0,
+      "npc_action": "stalk",
+      "flash": true,
+      "flash_color": "#ff2233",
+      "shake": 0.18,
+      "badge": "PLAYERS ONLINE: 2",
+      "sfx": "boom"
+    },
+    {
+      "text": "I sprinted straight for the exit, hit leave game, and it said, why are you running?",
+      "camera": "low_angle",
+      "action": "run",
+      "face": "scared",
+      "npc": true,
+      "npc_start_z": -10.5,
+      "npc_end_z": -3.2,
+      "npc_action": "stalk",
+      "shake": 0.30,
+      "badge": "LEAVE DISABLED",
+      "sfx": "whoosh"
+    }
+  ],
+  "post_caption": "Never join empty Roblox servers at 3 AM... Would you leave or check behind you? Follow for Part 2!",
+  "hashtags": ["#roblox", "#robloxstory", "#robloxhorror", "#3am", "#storytime", "#reels"]
+}

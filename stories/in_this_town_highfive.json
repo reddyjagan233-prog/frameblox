@@ -1,0 +1,202 @@
+{
+  "title": "In This Town Every High-Five Doubles Your Cash",
+  "theme": "huss_town",
+  "prop_type": "dollar",
+  "mood": "upbeat",
+  "music_volume": 0.14,
+  "voice": "en-US-AndrewNeural",
+  "rate": "+12%",
+  "pitch": "+0Hz",
+  "pause_s": 0.04,
+  "trim_silence": true,
+  "caption_style": "clean_word",
+  "font_name": "Arial",
+  "font_size": 92,
+  "margin_v": 690,
+  "text_color": "#FFFFFF",
+  "outline_color": "#000000",
+  "show_chat": false,
+  "show_nametags": false,
+  "show_progress": false,
+  "show_vignette": false,
+  "show_speaker_label": false,
+  "auto_cuts": false,
+  "auto_sfx": true,
+  "anim_speed": 1.15,
+  "player": {
+    "id": "player",
+    "name": "Hero",
+    "skin": "#f2cba5",
+    "shirt": "#16a34a",
+    "pants": "#14532d",
+    "hair": "#472c1c",
+    "cap": null,
+    "headband": "#22c55e",
+    "face": "happy_arcs",
+    "scale": 1.0
+  },
+  "friends": [
+    {
+      "id": "grandma",
+      "name": "Grandma",
+      "skin": "#f5d3b3",
+      "shirt": "#f472b6",
+      "pants": "#94a3b8",
+      "hair": "#e2e8f0",
+      "bun": true,
+      "face": "happy_arcs",
+      "scale": 0.96
+    },
+    {
+      "id": "neighbor",
+      "name": "Neighbor",
+      "skin": "#ecc39b",
+      "shirt": "#0ea5e9",
+      "pants": "#334155",
+      "hair": "#3f2e22",
+      "cap": "#ef4444",
+      "face": "happy_arcs",
+      "scale": 1.0
+    }
+  ],
+  "segments": [
+    {
+      "theme": "huss_town",
+      "text": "In this town, every high-five doubles your cash.",
+      "camera": "aerial_town",
+      "action": "wave",
+      "player_x": 0.0,
+      "player_z": 0.0,
+      "face": "happy_arcs",
+      "actors": {
+        "grandma": { "x": -3.2, "z": -1.5, "action": "wave", "face": "happy_arcs", "yaw": 0.2 },
+        "neighbor": { "x": 3.4, "z": -2.0, "action": "wave", "face": "happy_arcs", "yaw": -0.2 }
+      },
+      "sfx_list": [
+        { "kind": "cash_pop", "offset": 0.85, "volume": 0.56 }
+      ]
+    },
+    {
+      "theme": "huss_town",
+      "text": "One turned into two, then four, then eight.",
+      "camera": "wide_group",
+      "action": "jump_joy",
+      "player_x": 1.8,
+      "player_z": 1.5,
+      "face": "happy_arcs",
+      "actors": {
+        "neighbor": { "x": -2.2, "z": 1.0, "action": "jump_joy", "face": "happy_arcs", "yaw": 0.2 }
+      },
+      "sfx_list": [
+        { "kind": "cash_pop", "offset": 0.2, "volume": 0.45 },
+        { "kind": "cash_pop", "offset": 0.7, "volume": 0.50 },
+        { "kind": "cash_pop", "offset": 1.2, "volume": 0.55 }
+      ]
+    },
+    {
+      "theme": "huss_town",
+      "text": "Grandma high-fived the whole neighborhood.",
+      "camera": "side_hug",
+      "action": "hug_left",
+      "player_x": 1.0,
+      "player_z": 1.0,
+      "face": "happy_arcs",
+      "actors": {
+        "grandma": { "x": -1.0, "z": 1.0, "action": "hug_right", "face": "happy_arcs" }
+      },
+      "sfx_list": [
+        { "kind": "cash_rain", "offset": 0.2, "volume": 0.48 }
+      ]
+    },
+    {
+      "theme": "huss_bedroom",
+      "text": "At seven, I accidentally slapped my own mirror.",
+      "camera": "bedroom_wide",
+      "action": "panic",
+      "player_x": -1.2,
+      "player_z": 0.0,
+      "face": "shocked",
+      "shake": 0.20,
+      "sfx_list": [
+        { "kind": "boom", "offset": 0.85, "volume": 0.62 },
+        { "kind": "cash_rain", "offset": 0.9, "volume": 0.58 }
+      ]
+    },
+    {
+      "theme": "huss_bedroom",
+      "text": "A billion dollars buried my bed.",
+      "camera": "overhead_floor",
+      "action": "flail_floor",
+      "player_x": 0.0,
+      "player_z": 0.5,
+      "face": "shocked",
+      "sfx_list": [
+        { "kind": "cash_pop", "offset": 0.25, "volume": 0.52 }
+      ]
+    },
+    {
+      "theme": "huss_street_rain",
+      "text": "Money literally drowned the street outside the bank.",
+      "camera": "low_street_bank",
+      "action": "jump_joy",
+      "player_x": -2.6,
+      "player_z": 4.0,
+      "face": "shocked",
+      "actors": {
+        "neighbor": { "x": 2.8, "z": -6.0, "action": "angry_wave", "face": "shocked", "yaw": 0.0 }
+      },
+      "sfx_list": [
+        { "kind": "cash_rain", "offset": 0.0, "volume": 0.62 }
+      ]
+    },
+    {
+      "theme": "huss_flooded",
+      "text": "Nobody could even afford to touch the ground.",
+      "camera": "rooftop_wide",
+      "action": "angry_wave",
+      "player_x": 0.0,
+      "player_y": 7.1,
+      "player_z": 2.0,
+      "face": "shocked",
+      "actors": {
+        "neighbor": { "x": -10.5, "y": 7.1, "z": -2.0, "action": "angry_wave", "face": "angry_brows", "yaw": 0.35 },
+        "grandma": { "x": 9.8, "y": 7.1, "z": -3.0, "action": "wave", "face": "angry_brows", "yaw": -0.35 }
+      },
+      "sfx_list": [
+        { "kind": "cash_rain", "offset": 0.0, "volume": 0.50 }
+      ]
+    },
+    {
+      "theme": "huss_flooded",
+      "text": "My neighbor swore off high-fives forever.",
+      "camera": "rooftop_closeup",
+      "action": "angry_wave",
+      "player_x": 0.0,
+      "player_y": 7.1,
+      "player_z": 2.0,
+      "face": "angry_brows",
+      "shake": 0.14,
+      "sfx_list": [
+        { "kind": "boom", "offset": 0.1, "volume": 0.48 }
+      ]
+    },
+    {
+      "theme": "huss_flooded",
+      "text": "Wait, who wants a high-five?",
+      "camera": "rooftop_wide",
+      "action": "wave",
+      "player_x": 0.0,
+      "player_y": 7.1,
+      "player_z": 2.0,
+      "face": "smug",
+      "actors": {
+        "neighbor": { "x": -10.5, "y": 7.1, "z": -2.0, "action": "angry_wave", "face": "angry_brows", "yaw": 0.35 }
+      },
+      "sfx_list": [
+        { "kind": "cash_pop", "offset": 0.6, "volume": 0.62 }
+      ]
+    }
+  ],
+  "post_caption": "In this town every high-five doubles your cash ✋💵 How many high-fives before you break the economy? #inthistown #roblox #robloxstory #robloxanimation #reels",
+  "hashtags": ["#inthistown", "#roblox", "#robloxstory", "#robloxanimation", "#reels"]
+}

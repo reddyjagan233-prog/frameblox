@@ -1,0 +1,45 @@
+{
+  "name": "epic_saga",
+  "reference": "DhLapo_iv57",
+  "description": "Multi-voice fantasy / underdog / tournament Part 1 arc with 3-act swelling orchestral-electronic battle score and cliffhanger drop.",
+  "target_duration_s": [90, 120],
+  "target_shot_s": 2.50,
+  "mood": "epic_battle",
+  "music_volume": 0.24,
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "pause_s": 0.11,
+  "trim_silence": true,
+  "caption_style": "clean_word",
+  "font_name": "Arial",
+  "font_size": 92,
+  "margin_v": 690,
+  "text_color": "#FFFFFF",
+  "outline_color": "#000000",
+  "highlight_color": "#A78BFA",
+  "show_chat": false,
+  "show_nametags": false,
+  "show_progress": false,
+  "show_vignette": false,
+  "show_speaker_label": false,
+  "auto_cuts": false,
+  "auto_sfx": true,
+  "anim_speed": 1.0,
+  "speakers": {
+    "narrator": {
+      "preset": "narrator_story",
+      "name": "Narrator",
+      "color": "#FFFFFF"
+    },
+    "rival": {
+      "preset": "rival_smug",
+      "name": "Rival",
+      "color": "#F59E0B"
+    },
+    "master": {
+      "preset": "master_deep",
+      "name": "Master",
+      "color": "#A78BFA"
+    }
+  }
+}

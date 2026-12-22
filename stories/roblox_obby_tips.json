@@ -1,0 +1,48 @@
+{
+  "title": "The Obby Glitch Nobody Talks About",
+  "hook": "THIS OBBY WAS IMPOSSIBLE",
+  "hook_duration": 2.6,
+  "theme": "obby_neon",
+  "mood": "upbeat",
+  "music_volume": 0.18,
+  "voice": "en-US-AndrewNeural",
+  "rate": "+16%",
+  "pitch": "+2Hz",
+  "highlight_color": "#FFE600",
+  "text_color": "#FFFFFF",
+  "pause_s": 0.10,
+  "player": {
+    "skin": "#f6c945",
+    "shirt": "#00d4ff",
+    "pants": "#222638",
+    "cap": "#ffe600"
+  },
+  "segments": [
+    {
+      "text": "Everyone said this neon Roblox obby was impossible to beat without spending Robux.",
+      "camera": "follow_run",
+      "action": "jump",
+      "face": "smug",
+      "badge": "STAGE 99 • NO ROBUX",
+      "sfx": "ding"
+    },
+    {
+      "text": "So I stayed up trying every single jump until I found one tiny secret shortcut.",
+      "camera": "orbit",
+      "action": "run",
+      "face": "happy",
+      "badge": "SHORTCUT FOUND",
+      "sfx": "whoosh"
+    },
+    {
+      "text": "You just jump early on the spinning ring and skip twenty stages in two seconds.",
+      "camera": "front_dolly",
+      "action": "wave",
+      "face": "smug",
+      "badge": "FOLLOW FOR MORE",
+      "sfx": "ding"
+    }
+  ],
+  "post_caption": "Found the fastest way past Stage 99 with zero Robux. Tag a friend who keeps falling!",
+  "hashtags": ["#roblox", "#robloxobby", "#robloxtips", "#gaming", "#reels"]
+}

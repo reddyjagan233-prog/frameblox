@@ -1,0 +1,46 @@
+{
+  "name": "twist_30s",
+  "reference": "DfkyO1vJtfM",
+  "description": "Tight 30s reversal twist with driving dark-pop/piano-string build, top-center 2-4 word ALL-CAPS captions, and music pull into a whispered final line.",
+  "target_duration_s": [28, 35],
+  "target_shot_s": 1.90,
+  "mood": "twist_tension",
+  "music_volume": 0.24,
+  "rate": "+9%",
+  "pitch": "+0Hz",
+  "pause_s": 0.06,
+  "trim_silence": true,
+  "caption_style": "top_caps",
+  "caption_words": 4,
+  "font_name": "Arial Black",
+  "font_size": 70,
+  "margin_v": 230,
+  "text_color": "#FFFFFF",
+  "outline_color": "#000000",
+  "highlight_color": "#FFFFFF",
+  "show_chat": false,
+  "show_nametags": false,
+  "show_progress": false,
+  "show_vignette": false,
+  "show_speaker_label": false,
+  "auto_cuts": false,
+  "auto_sfx": true,
+  "anim_speed": 1.05,
+  "speakers": {
+    "narrator": {
+      "preset": "narrator_story",
+      "name": "Narrator",
+      "color": "#FFFFFF"
+    },
+    "rival": {
+      "preset": "rival_smug",
+      "name": "Bully",
+      "color": "#FF6B6B"
+    },
+    "whisper": {
+      "preset": "whisper_twist",
+      "name": "Twist",
+      "color": "#93C5FD"
+    }
+  }
+}
